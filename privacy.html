@@ -115,7 +115,7 @@ cancellata dal server.</p>
 <p>Se lo scegli in <strong>Impostazioni › Privacy e consensi › Copia cifrata dei dati di salute</strong>
 (spenta di partenza, e solo dopo il consenso ai dati sulla salute), Gym Time tiene una copia del battito
 degli allenamenti (riepilogo, zone, recuperi, andamento, battito per esercizio), del respiro serie per
-serie e di VO2max e ossigeno nel sangue letti da Salute. Serve a ritrovarli se cambi o perdi il telefono,
+serie, di VO2max e ossigeno nel sangue letti da Salute e delle mappe delle uscite all'aperto. Serve a ritrovarli se cambi o perdi il telefono,
 e a vederli sull'iPad e sugli altri tuoi dispositivi.</p>
 <p>La copia viene <strong>cifrata sul tuo telefono</strong> (AES-GCM a 256 bit) con una chiave che sta
 solo nel tuo portachiavi di iCloud, e salvata così su Google Firebase (database a Milano). Il server non
@@ -132,7 +132,8 @@ trattamento.</p>
 <h3>Uscite all'aperto e posizione</h3>
 <p>Durante una corsa, una camminata, un'uscita in bici o una partita registrata col telefono, l'app usa la
 posizione (anche a schermo spento) solo finché l'uscita è in corso, e la spegne alla fine. Il percorso
-resta nel tuo diario (anche su iPad e nella tua copia iCloud o Google Drive) e in Salute. Agli amici e al
+resta sul telefono, in Salute e nella tua copia Google Drive, se la usi; su iCloud l'uscita va senza la mappa, che
+arriva sugli altri tuoi dispositivi solo con la copia cifrata dei dati di salute. Agli amici e al
 tuo allenatore va solo se accendi «Percorso delle uscite all'aperto» nella loro pagina («Cosa vede di te»,
 spento di partenza): partono gli ultimi tre percorsi, con meno punti, cifrati come il resto (vedi «Amici e
 club»).</p>
@@ -385,8 +386,8 @@ turned off and deleted from the server.</p>
 <h3>Encrypted copy of health data</h3>
 <p>If you choose it in <strong>Settings › Privacy and consent › Encrypted copy of health data</strong>
 (off by default, and only after consent to health data), Gym Time keeps a copy of workout heart rate
-(summary, zones, recovery, trend, heart rate per exercise), breathing set by set, and VO2 max and blood
-oxygen read from Health. It lets you find them again if you change or lose your phone, and see them on
+(summary, zones, recovery, trend, heart rate per exercise), breathing set by set, VO2 max and blood
+oxygen read from Health, and the maps of outdoor outings. It lets you find them again if you change or lose your phone, and see them on
 your iPad and your other devices.</p>
 <p>The copy is <strong>encrypted on your phone</strong> (256-bit AES-GCM) with a key that is kept only in
 your iCloud Keychain, and stored in that form on Google Firebase (database in Milan, Italy). The server
@@ -402,7 +403,8 @@ processor.</p>
 <h3>Outdoor outings and location</h3>
 <p>During a run, a walk, a bike ride or a match recorded with the phone, the app uses your location (also
 with the screen off) only while the outing is in progress, and turns it off at the end. The route stays in
-your log (also on iPad and in your iCloud or Google Drive copy) and in Health. It goes to friends and your
+the phone, in Health and in your Google Drive copy, if you use it; the outing goes to iCloud without the map,
+which reaches your other devices only with the encrypted copy of health data. It goes to friends and your
 coach only if you turn on «Outdoor routes» on their page («What they see of you», off by default): the
 last three routes are sent, with fewer points, encrypted like everything else (see «Friends and
 clubs»).</p>
