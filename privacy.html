@@ -10,7 +10,7 @@
 <main>
 <nav><a href="index.html">Assistenza</a><a href="privacy.html">Privacy</a><a href="#english">English</a></nav>
 <h1>Informativa sulla privacy</h1>
-<p class="sotto">Gym Time · aggiornata il 17 novembre 2026</p>
+<p class="sotto">Gym Time · aggiornata il 2 dicembre 2026</p>
 
 <p>Gym Time non mostra pubblicità e non usa servizi di analisi o di tracciamento.</p>
 
@@ -25,7 +25,8 @@ Google Firebase Authentication (server negli Stati Uniti; il trasferimento è co
 Framework UE-USA e dalle clausole contrattuali standard). Servono solo a farti accedere e a
 riconoscerti su tutti i tuoi dispositivi, e restano finché non elimini l'account da
 <strong>Impostazioni › Profilo e account</strong>. Eliminandolo spariscono dal server anche il tuo
-ID pubblico, i codici dati agli amici e il tuo posto nei club.</p>
+ID pubblico, i codici dati agli amici, il tuo posto nei club, i dati del collegamento con Eat Time e la copia
+cifrata dei dati di salute.</p>
 
 <h3>Quanto usi l'app</h3>
 <p>Con l'account fatto, l'app tiene per ogni giorno quattro numeri: quanto tempo è rimasta aperta,
@@ -47,7 +48,8 @@ dati su di te né sui tuoi allenamenti.</p>
 <p>Se attivi la sincronizzazione, questi dati vengono copiati nel tuo database iCloud privato, gestito
 da Apple, a cui lo sviluppatore non ha accesso. Il battito degli allenamenti e i dati presi da Salute
 (peso, altezza, anno di nascita, sesso, ore di sonno, vita e massa grassa) non vanno in iCloud: restano
-sul telefono e nelle sue copie di sicurezza. Puoi cancellare la copia in qualsiasi momento da
+sul telefono e nelle sue copie di sicurezza e, se la accendi, nella copia cifrata dei dati di salute (vedi
+sotto). Puoi cancellare la copia in qualsiasi momento da
 <strong>Impostazioni › Dati e backup</strong>.</p>
 
 <h3>Google Drive</h3>
@@ -66,12 +68,14 @@ servizi API di Google</a>, compresi i requisiti di Uso limitato (Limited Use).</
 <h3>Salute</h3>
 <p>Solo con il consenso ai dati sulla salute (vedi sotto) e con il permesso che dai a Salute, l'app
 salva in Salute gli allenamenti, le loro calorie e il peso delle Misure, e legge il battito, gli
-allenamenti delle altre app, le calorie dell'Apple Watch, peso, altezza, anno di nascita e sesso e, solo
+allenamenti delle altre app, le calorie dell'Apple Watch, VO2max e ossigeno nel sangue stimati dall'orologio, peso, altezza, anno di nascita e sesso e, solo
 se li scegli tu, le ore di sonno (per il Percorso) e vita e massa grassa scritte in Salute dall'app di un
 metro o di un plicometro che indichi tu. Senza
 il consenso Gym Time non legge e non scrive in Salute. Questi dati restano sul telefono e non vanno in
-iCloud. Escono solo verso chi scegli tu: la tua copia su Google Drive, se la usi, e il tuo allenatore,
-se ne hai uno (cifrati, vedi «Amici e club»). Non servono a pubblicità né a profilazione. A Claude
+iCloud. Escono solo verso chi scegli tu: la tua copia su Google Drive, se la usi, la copia cifrata dei dati di
+salute, se la accendi, e il tuo allenatore, se ne hai uno (cifrati, vedi «Amici e club»). Gli allenamenti
+delle altre app (per esempio Strava o Garmin) si vedono nel Calendario e contano per record, chilometri e
+calorie come quelli di Gym Time, ma restano sul telefono: non vanno nel diario, in iCloud né agli amici. Non servono a pubblicità né a profilazione. A Claude
 battito, peso, altezza e sonno vanno solo se li accendi in «Cosa parte»; gli allenamenti delle altre app solo
 per scrivere una scheda o per un report di Spot (vedi «Intelligenza artificiale»).</p>
 
@@ -88,7 +92,8 @@ respiro serie per serie; calorie stimate; chili degli esercizi a corpo libero e 
 peso corporeo» con un amico; progressi del corpo (misure e foto); lo scambio con Salute; i check-in al
 tuo allenatore.</p>
 <p><strong>Telefono e copie:</strong> restano sul telefono e nelle copie che scegli: in iCloud senza il
-battito e i dati presi da Salute, su Google Drive tutti.</p>
+battito e i dati presi da Salute, su Google Drive tutti; battito, respiro, VO2max e ossigeno nel sangue
+anche nella copia cifrata, se la accendi.</p>
 <p><strong>Salute:</strong> se l'hai collegata, l'app ci scrive gli allenamenti, le loro calorie e il
 peso, e ne legge i dati (vedi «Salute»).</p>
 <p><strong>Allenatore:</strong> se ne hai uno, riceve le tue sedute con battito, respiro e peso, e i
@@ -103,7 +108,39 @@ consensi</strong>): da subito l'app non usa, non mostra e non manda più questi 
 allenatore né a Claude. Al primo aggiornamento il profilo per il tuo allenatore viene ripubblicato
 senza battito, respiro, peso e check-in, e la copia sul suo telefono viene sostituita: lì quei dati
 spariscono da soli. Quelli già salvati restano tuoi, sul tuo telefono e nelle tue copie, finché non li
-cancelli; ridando il consenso tornano. Il permesso dato a Salute lo togli dall'app Salute.</p>
+cancelli; ridando il consenso tornano. Il permesso dato a Salute lo togli dall'app Salute. Anche la copia cifrata dei dati di salute viene spenta e
+cancellata dal server.</p>
+
+<h3>Copia cifrata dei dati di salute</h3>
+<p>Se lo scegli in <strong>Impostazioni › Privacy e consensi › Copia cifrata dei dati di salute</strong>
+(spenta di partenza, e solo dopo il consenso ai dati sulla salute), Gym Time tiene una copia del battito
+degli allenamenti (riepilogo, zone, recuperi, andamento, battito per esercizio), del respiro serie per
+serie e di VO2max e ossigeno nel sangue letti da Salute. Serve a ritrovarli se cambi o perdi il telefono,
+e a vederli sull'iPad e sugli altri tuoi dispositivi.</p>
+<p>La copia viene <strong>cifrata sul tuo telefono</strong> (AES-GCM a 256 bit) con una chiave che sta
+solo nel tuo portachiavi di iCloud, e salvata così su Google Firebase (database a Milano). Il server non
+riceve mai la chiave: Google e lo sviluppatore non possono leggere il contenuto. Vedono solo che il tuo
+account ha delle copie, quando sono state scritte e quanto sono grandi.</p>
+<p>Se perdi la chiave (per esempio perché il portachiavi di iCloud è spento, o perché perdi tutti i tuoi
+dispositivi e l'accesso all'account Apple), la copia non si può più aprire; i dati restano in Salute e sul
+telefono che li ha registrati.</p>
+<p>Base giuridica: il tuo consenso esplicito (art. 9.2.a del GDPR). Puoi toglierlo quando vuoi spegnendo
+l'interruttore: le copie vengono cancellate dal server. Vengono cancellate anche se togli il consenso ai
+dati sulla salute o se elimini l'account. Google le tratta per conto del titolare, come responsabile del
+trattamento.</p>
+
+<h3>Uscite all'aperto e posizione</h3>
+<p>Durante una corsa, una camminata, un'uscita in bici o una partita registrata col telefono, l'app usa la
+posizione (anche a schermo spento) solo finché l'uscita è in corso, e la spegne alla fine. Il percorso
+resta nel tuo diario (anche su iPad e nella tua copia iCloud o Google Drive) e in Salute. Agli amici e al
+tuo allenatore va solo se accendi «Percorso delle uscite all'aperto» nella loro pagina («Cosa vede di te»,
+spento di partenza): partono gli ultimi tre percorsi, con meno punti, cifrati come il resto (vedi «Amici e
+club»).</p>
+<p><strong>Posizione dal vivo agli amici:</strong> prima di partire puoi sceglierla per quell'uscita
+(spenta di partenza), con al massimo tre amici di Gym Time. Ogni minuto la strada fatta, la distanza e il
+tempo vengono cifrati sul tuo telefono con il codice di ognuno di quegli amici e salvati su Google
+Firebase (database a Milano), dove né Google né lo sviluppatore possono leggerli; li vedono solo loro,
+nella loro app. A fine uscita, o se la scarti, vengono cancellati dal server.</p>
 
 <h3>Luogo dell'allenamento</h3>
 <p>Se non lo spegni (<strong>Impostazioni › Allenamento › Luogo dell'allenamento</strong>), quando
@@ -258,7 +295,7 @@ artificiale</strong>, senza conseguenze su quello che hai fatto prima. Puoi anch
 Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>).</p>
 
 <h2 id="english">Privacy policy (English)</h2>
-<p class="sotto">Gym Time · updated 10 November 2026</p>
+<p class="sotto">Gym Time · updated 2 December 2026</p>
 <p>Gym Time shows no ads and uses no analytics or tracking services.</p>
 <h3>Data controller</h3>
 <p>Nicola Barbolini, <a href="mailto:nicola.barbolini@previsiocontrolling.it">nicola.barbolini@previsiocontrolling.it</a>.</p>
@@ -268,8 +305,8 @@ email (with Apple it can be a hidden address created by Apple) and an identifier
 Firebase Authentication (servers in the United States; the transfer is covered by the EU-US Data
 Privacy Framework and standard contractual clauses). They are used only to sign you in and recognise
 you on your devices, and are kept until you delete the account in <strong>Settings › Profile &amp;
-account</strong>. Deleting it also removes your public ID, the codes given to friends and your place in
-clubs from the server.</p>
+account</strong>. Deleting it also removes your public ID, the codes given to friends, your place in
+clubs, the Eat Time link data and the encrypted copy of health data from the server.</p>
 <h3>How much you use the app</h3>
 <p>With an account, the app keeps four numbers for each day: how long it stayed open, how many times
 you opened it, how many workouts you saved and how many requests you made to the AI. Nothing of what
@@ -281,12 +318,14 @@ They are deleted when you delete the account.</p>
 <p>To make sure only the real app writes to Firebase, the phone uses Apple's App Attest and Google's
 Firebase App Check: a check that the device and the app are genuine. It sends no data about you or
 your workouts.</p>
-<h3>On your device and in iCloud</h3>
-<p>Plans, workouts, body measurements and photos stay on your device. If you turn on sync, they are
-copied to your private iCloud database, managed by Apple, which the developer cannot access. Workout
-heart rate and the data taken from Health (weight, height, year of birth, sex, hours of sleep, waist and
-body fat) do not go to iCloud: they stay on the phone and in its backups. You can delete the copy at any time in
-<strong>Settings › Data &amp; backup</strong>.</p>
+<h3>Data on your device</h3>
+<p>Plans, workouts, body measurements and photos stay on your device.</p>
+<h3>iCloud</h3>
+<p>If you turn on sync, this data is copied to your private iCloud database, managed by Apple, which the
+developer cannot access. Workout heart rate and the data taken from Health (weight, height, year of
+birth, sex, hours of sleep, waist and body fat) do not go to iCloud: they stay on the phone and in its
+backups and, if you turn it on, in the encrypted copy of health data (see below). You can delete the copy
+at any time in <strong>Settings › Data &amp; backup</strong>.</p>
 <h3>Google Drive</h3>
 <p>Instead of iCloud you can keep the copy on your Google Drive. Gym Time asks Google only for the
 <code>drive.appdata</code> permission: a hidden folder that only Gym Time can see, while the app cannot
@@ -298,20 +337,18 @@ remove the permission from your Google account.</p>
 <p>Gym Time's use and transfer to any other app of information received from Google APIs will adhere to
 the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User
 Data Policy</a>, including the Limited Use requirements.</p>
-<h3>Workout location</h3>
-<p>Unless you turn it off (<strong>Settings › Workout › Workout location</strong>), when you save a
-workout the app asks for your location once and turns it, through Apple's maps service, into the name of
-the place (for example «McFit, Milano»). Only the name is saved, never the coordinates: it stays in your
-log and in your iCloud or Google Drive copy, and is sent neither to friends nor to your coach.</p>
 <h3>Health</h3>
 <p>Only with your consent to health data (see below) and with the permission you give Health, the app
 saves to Health your workouts, their calories and the weight from Measurements, and reads heart rate,
-workouts from other apps, Apple Watch calories, weight, height, year of birth and sex and, only if you
+workouts from other apps, Apple Watch calories, VO2 max and blood oxygen estimated by the watch, weight, height, year of birth and sex and, only if you
 choose so, hours of sleep (for the Journey) and the waist and body fat written to Health by the app of a
 smart tape or caliper you pick. Without the
 consent Gym Time neither reads nor writes Health. This data stays on the phone and does not go to
-iCloud. It leaves only towards whom you choose: your Google Drive copy, if you use it, and your coach,
-if you have one (encrypted, see «Friends and clubs»). It is never used for advertising or profiling.
+iCloud. It leaves only towards whom you choose: your Google Drive copy, if you use it, the encrypted copy of
+health data, if you turn it on, and your coach, if you have one (encrypted, see «Friends and clubs»).
+Workouts from other apps (for example Strava or Garmin) show in the Calendar and count for records,
+kilometres and calories like Gym Time's own, but stay on the phone: they don't go to your log, to iCloud
+or to friends. It is never used for advertising or profiling.
 Heart rate, weight, height and sleep go to Claude only if you turn them on in «What is sent»; workouts from
 other apps only to write a plan or for a Spot report (see «Artificial intelligence»).</p>
 <h3>Health data and consent</h3>
@@ -327,7 +364,8 @@ sets; breathing set by set; estimated calories; bodyweight exercise loads and th
 weight» duel with a friend; body progress (measurements and photos); the exchange with Health;
 check-ins to your coach.</p>
 <p><strong>Phone and copies:</strong> it stays on the phone and in the copies you choose: in iCloud
-without heart rate and the data taken from Health, on Google Drive all of it.</p>
+without heart rate and the data taken from Health, on Google Drive all of it; heart rate, breathing, VO2
+max and blood oxygen also in the encrypted copy, if you turn it on.</p>
 <p><strong>Health:</strong> if connected, the app writes your workouts, their calories and your weight
 to it, and reads its data (see «Health»).</p>
 <p><strong>Coach:</strong> if you have one, they receive your sessions with heart rate, breathing and
@@ -342,7 +380,42 @@ consent</strong>): right away the app no longer uses, shows or sends this data, 
 nor to Claude. At the next update the profile for your coach is republished without heart rate,
 breathing, weight and check-ins, and the copy on their phone is replaced: there that data disappears on
 its own. What is already saved stays yours, on your phone and in your copies, until you delete it; it
-comes back if you give consent again. You remove the permission given to Health in the Health app.</p>
+comes back if you give consent again. You remove the permission given to Health in the Health app. The encrypted copy of health data is also
+turned off and deleted from the server.</p>
+<h3>Encrypted copy of health data</h3>
+<p>If you choose it in <strong>Settings › Privacy and consent › Encrypted copy of health data</strong>
+(off by default, and only after consent to health data), Gym Time keeps a copy of workout heart rate
+(summary, zones, recovery, trend, heart rate per exercise), breathing set by set, and VO2 max and blood
+oxygen read from Health. It lets you find them again if you change or lose your phone, and see them on
+your iPad and your other devices.</p>
+<p>The copy is <strong>encrypted on your phone</strong> (256-bit AES-GCM) with a key that is kept only in
+your iCloud Keychain, and stored in that form on Google Firebase (database in Milan, Italy). The server
+never receives the key: Google and the developer cannot read the content. They only see that your account
+has copies, when they were written and how large they are.</p>
+<p>If you lose the key (for example because iCloud Keychain is off, or because you lose all your devices
+and access to your Apple Account), the copy can no longer be opened; the data stays in Health and on the
+phone that recorded it.</p>
+<p>Legal basis: your explicit consent (Art. 9(2)(a) GDPR). You can withdraw it at any time by turning the
+switch off: the copies are deleted from the server. They are also deleted if you withdraw consent to
+health data or delete your account. Google processes them on the controller's behalf, as a
+processor.</p>
+<h3>Outdoor outings and location</h3>
+<p>During a run, a walk, a bike ride or a match recorded with the phone, the app uses your location (also
+with the screen off) only while the outing is in progress, and turns it off at the end. The route stays in
+your log (also on iPad and in your iCloud or Google Drive copy) and in Health. It goes to friends and your
+coach only if you turn on «Outdoor routes» on their page («What they see of you», off by default): the
+last three routes are sent, with fewer points, encrypted like everything else (see «Friends and
+clubs»).</p>
+<p><strong>Live location to friends:</strong> before starting you can choose it for that outing (off by
+default), with up to three Gym Time friends. Every minute the route so far, the distance and the time are
+encrypted on your phone with each of those friends' codes and stored on Google Firebase (database in
+Milan, Italy), where neither Google nor the developer can read them; only they see them, in their app.
+When the outing ends, or if you discard it, they are deleted from the server.</p>
+<h3>Workout location</h3>
+<p>Unless you turn it off (<strong>Settings › Workout › Workout location</strong>), when you save a
+workout the app asks for your location once and turns it, through Apple's maps service, into the name of
+the place (for example «McFit, Milano»). Only the name is saved, never the coordinates: it stays in your
+log and in your iCloud or Google Drive copy, and is sent neither to friends nor to your coach.</p>
 <h3>Friends and clubs</h3>
 <p>What you share with a friend or a club is encrypted on your device with a code only you know, and
 stored in that form on iCloud and on Google Firebase (database in Milan, Italy): neither Apple, nor
