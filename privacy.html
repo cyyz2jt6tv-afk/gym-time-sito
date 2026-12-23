@@ -26,8 +26,8 @@ Google Firebase Authentication (server negli Stati Uniti; il trasferimento è co
 Framework UE-USA e dalle clausole contrattuali standard). Servono solo a farti accedere e a
 riconoscerti su tutti i tuoi dispositivi, e restano finché non elimini l'account da
 <strong>Impostazioni › Profilo e account</strong>. Eliminandolo spariscono dal server anche il tuo
-ID pubblico, i codici dati agli amici, il tuo posto nei club, i dati del collegamento con Eat Time e la copia
-cifrata dei dati di salute.</p>
+ID pubblico, i codici dati agli amici, il tuo posto nei club, i dati del collegamento con Eat Time, la copia
+cifrata dei dati di salute e, se li hai, i conti dell'IA e delle ricerche negli studi.</p>
 
 <h3>Quanto usi l'app</h3>
 <p>Con l'account fatto, l'app tiene per ogni giorno alcuni numeri: quanto tempo è rimasta aperta,
@@ -215,11 +215,14 @@ la fotocamera per le foto di esercizi e progressi.</p>
 <h3>Intelligenza artificiale (Claude)</h3>
 <p>Alcune funzioni usano Claude, l'IA di Anthropic; nell'app si riconoscono dal colore blu. Ognuna
 manda solo quello che le serve.</p>
-<p><strong>Anonime:</strong> le richieste partono dal telefono senza il tuo account, la tua email o il
-tuo nome, e con una chiave uguale per tutti: Anthropic non sa chi le manda. L'età parte in fasce («35–39
-anni»), mai l'anno di nascita; il nome del secondo posto in cui ti alleni resta sul telefono. Come per
-ogni collegamento a internet, Anthropic vede l'indirizzo della rete da cui parte la richiesta, senza
-poterlo collegare a te.</p>
+<p><strong>Cosa sa chi:</strong> le richieste all'IA di Gym Time passano da un nostro server (Google
+Firebase, Milano). Al server arrivano con il tuo account, che serve a controllare che tu possa usare l'IA,
+a far valere i limiti e a contare la spesa. Il server le inoltra ad Anthropic con la chiave di Gym Time,
+uguale per tutti, senza il tuo account, la tua email o il tuo nome: Anthropic non sa chi le manda e vede
+l'indirizzo di rete del nostro server, non il tuo. Il server non salva il testo, le foto né le risposte;
+come per ogni collegamento a internet, restano per un periodo limitato i registri tecnici di Google, con
+l'indirizzo di rete. L'età parte in fasce («35–39 anni»), mai l'anno di nascita; il nome del secondo posto
+in cui ti alleni resta sul telefono.</p>
 <p><strong>Leggere una scheda:</strong> quando scegli una foto o un PDF sotto «Con Claude, subito»,
 partono la foto o il PDF, così come sono: se c'è un nome o un volto, coprilo prima.</p>
 <p><strong>Cercare e aggiungere esercizi:</strong> con «Cerca con l'IA» e «Aggiungi con l'IA» parte la
@@ -275,15 +278,19 @@ colleghi diventano «[nome]», ed email, numeri di telefono e link diventano «[
 con un interruttore, oppure una funzione alla volta; una funzione spenta sparisce dall'app. Per leggere
 o scrivere una scheda resta la strada senza Claude: l'app prepara il testo e sei tu a portarlo nell'IA
 che usi.</p>
-<p><strong>Limiti:</strong> ogni account ha un numero di richieste al giorno per ogni funzione; si
-riparte a mezzanotte. Il conteggio sta solo sul telefono.</p>
-<p><strong>Costi:</strong> per tenere d'occhio la spesa, l'app conta in forma anonima le richieste
-all'IA: quante, quanti token e quanto costano, sommate per giorno e per funzione, senza account, nomi né
-contenuti.</p>
+<p><strong>Limiti:</strong> ogni account ha un numero di richieste al giorno per funzione e un tetto di
+spesa al mese. Il conto lo tiene il nostro server, legato al tuo account: le richieste del giorno per
+funzione e la spesa del mese. Il server tiene solo il conto dell'ultimo giorno e
+dell'ultimo mese in cui hai usato l'IA, e lo cancella quando elimini l'account. L'app ne tiene una copia sul telefono.</p>
+<p><strong>Costi:</strong> per tenere d'occhio la spesa, l'app conta le richieste all'IA: quante, quanti
+token e quanto costano, sommate per giorno e per funzione, senza account, nomi né contenuti. Il server
+somma anche la spesa di tutti, per fermare l'IA prima di superare il budget. Il conto per account lo vede
+il titolare.</p>
 <p><strong>Clienti di una palestra:</strong> Coach AI scrive commenti e report per un cliente, e il
 trainer gli scrive una scheda con Claude, solo con il consenso all'IA che il cliente ha firmato e con i
 soli dati sulla salute che il cliente ha scelto lì. Il commento scritto per un atleta arriva anche al
-suo allenatore, se ne ha uno.</p>
+suo allenatore, se ne ha uno. Le richieste per un cliente passano dal server di Gym Time con l'account del
+trainer, che serve per limiti e spesa; il server non le salva.</p>
 <p><strong>La tua IA:</strong> in Impostazioni › Intelligenza artificiale › «La tua IA» scegli chi
 risponde alle funzioni con l'IA. Con <strong>Claude e una tua chiave</strong> di Anthropic le richieste
 partono sul tuo conto Anthropic, alle tue condizioni con Anthropic. Con <strong>un altro servizio</strong>
@@ -291,12 +298,13 @@ partono sul tuo conto Anthropic, alle tue condizioni con Anthropic. Con <strong>
 acceso in «Cosa parte» e senza il tuo nome, vanno a quel servizio, sul tuo conto e alle sue condizioni:
 lo scegli e lo paghi tu, e quel rapporto è fra te e il servizio. Con <strong>un'IA sul tuo computer</strong>
 (per esempio LM Studio o Ollama) le richieste vanno al tuo computer, nella rete di casa o con un
-collegamento privato come Tailscale, senza passare da Gym Time né da altri servizi. In questi casi Gym
-Time non vede le richieste e non le conta nei suoi costi. Con il profilo di un cliente della palestra
+collegamento privato come Tailscale, senza passare da Gym Time né da altri servizi. In questi casi le
+richieste partono dal telefono senza passare dal nostro server: Gym Time non le vede e non le conta nei
+suoi costi. Con il profilo di un cliente della palestra
 aperto, i suoi dati vanno sempre e solo a Claude, come dice il consenso che ha firmato: mai al servizio
 che il trainer ha scelto per sé.</p>
-<p><strong>A chi e per quanto:</strong> per usare Claude serve l'accesso a Gym Time. I dati vanno ad
-Anthropic, responsabile del trattamento per conto del titolare secondo il suo accordo sul trattamento
+<p><strong>A chi e per quanto:</strong> per usare Claude serve l'accesso a Gym Time. I dati vanno,
+attraverso il nostro server, ad Anthropic, responsabile del trattamento per conto del titolare secondo il suo accordo sul trattamento
 dei dati (DPA); per chi è nello Spazio economico europeo il contratto è con Anthropic Ireland, Limited,
 e il trattamento avviene su server negli Stati Uniti, con le clausole contrattuali standard della
 Commissione europea. Anthropic li usa solo per rispondere, non per addestrare i modelli, e li cancella
@@ -346,7 +354,8 @@ Firebase Authentication (servers in the United States; the transfer is covered b
 Privacy Framework and standard contractual clauses). They are used only to sign you in and recognise
 you on your devices, and are kept until you delete the account in <strong>Settings › Profile &amp;
 account</strong>. Deleting it also removes your public ID, the codes given to friends, your place in
-clubs, the Eat Time link data and the encrypted copy of health data from the server.</p>
+clubs, the Eat Time link data, the encrypted copy of health data and, if you have them, the AI and
+study-search counts from the server.</p>
 <h3>How much you use the app</h3>
 <p>With an account, the app keeps a few numbers for each day: how long it stayed open, how many times
 you opened it, how many workouts you saved, how many requests you made to the AI and, for requests paid
@@ -512,11 +521,14 @@ exercise and progress photos.</p>
 <h3>Artificial intelligence (Claude)</h3>
 <p>Some features use Claude, Anthropic's AI; in the app you recognise them by the colour blue. Each
 sends only what it needs.</p>
-<p><strong>Anonymous:</strong> requests leave the phone without your account, your email or your name,
-and with a key that is the same for everyone: Anthropic doesn't know who sends them. Age is sent as a
-range («aged 35–39»), never the year of birth; the name of the second place where you train stays on
-the phone. As with any internet connection, Anthropic sees the network address the request comes from,
-without being able to link it to you.</p>
+<p><strong>Who knows what:</strong> requests to Gym Time's AI go through a server of ours (Google
+Firebase, Milan, Italy). They reach the server with your account, used to check that you may use the AI, to
+apply the limits and to count the cost. The server forwards them to Anthropic with Gym Time's key, the same
+for everyone, without your account, email or name: Anthropic doesn't know who sends them and sees our
+server's network address, not yours. The server does not save the text, the photos or the answers; as with
+any internet connection, Google's technical logs, including the network address, are kept for a limited
+time. Age is sent as a range («aged 35–39»), never the year of birth; the name of the second place where
+you train stays on the phone.</p>
 <p><strong>Reading a plan:</strong> when you choose a photo or PDF under «With Claude, right away», the
 photo or PDF is sent as it is: if there's a name or a face, cover it first.</p>
 <p><strong>Finding and adding exercises:</strong> with «Search with AI» and «Add with AI» the sentence you
@@ -572,15 +584,19 @@ are sent as you left them: what you cover in black is not sent.</p>
 everything off with one switch, or one feature at a time; a feature that is off disappears from the
 app. To read or write a plan the way without Claude stays: the app prepares the text and you take it to
 the AI you use.</p>
-<p><strong>Limits:</strong> each account has a number of requests per day for each feature; it starts
-again at midnight. The count is kept only on the phone.</p>
-<p><strong>Costs:</strong> to keep an eye on costs, the app counts AI requests anonymously: how many,
-how many tokens and what they cost, added up by day and feature, with no account, names or
-content.</p>
+<p><strong>Limits:</strong> each account has a number of requests per day for each feature and a monthly
+spending cap. Our server keeps the count, tied to your account: today's requests per feature and this
+month's cost. The server keeps only the count of the last day and the last month in which you used the
+AI, and deletes it when you delete your account. The app keeps a copy on the phone.</p>
+<p><strong>Costs:</strong> to keep an eye on costs, the app counts AI requests: how many, how many tokens
+and what they cost, added up by day and feature, with no account, names or content. The server also adds up
+everyone's spending, to stop the AI before the budget is exceeded. The data controller can see the
+per-account count.</p>
 <p><strong>Gym clients:</strong> Coach AI writes comments and reports for a client, and the trainer
 writes them a plan with Claude, only with the AI consent the client signed and with only the health data
 the client chose there. The comment written for an athlete also reaches their coach, if they have
-one.</p>
+one. Requests for a client go through Gym Time's server with the trainer's account, used for limits and
+costs; the server does not save them.</p>
 <p><strong>Your AI:</strong> in Settings › Artificial intelligence › «Your AI» you choose who answers
 the AI features. With <strong>Claude and your own key</strong> from Anthropic, requests go on your
 Anthropic account, under your own terms with Anthropic. With <strong>another service</strong> (for example
@@ -589,11 +605,12 @@ is sent» and without your name, go to that service, on your account and under i
 and pay for it, and that relationship is between you and the service. With <strong>an AI on your
 computer</strong> (for example LM Studio or Ollama) requests go to your computer, on your home network or
 through a private link such as Tailscale, without passing through Gym Time or any other service. In
-these cases Gym Time doesn't see the requests and doesn't count them in its costs. With a gym client's
+these cases requests leave the phone without going through our server: Gym Time doesn't see them and
+doesn't count them in its costs. With a gym client's
 profile open, their data always goes to Claude only, as the consent they signed says: never to the
 service the trainer chose for themselves.</p>
 <p><strong>To whom and for how long:</strong> using Claude requires signing in to Gym Time. The data
-goes to Anthropic, a processor on the controller's behalf under its data processing addendum (DPA); for
+goes, through our server, to Anthropic, a processor on the controller's behalf under its data processing addendum (DPA); for
 people in the European Economic Area the contract is with Anthropic Ireland, Limited, and processing
 takes place on servers in the United States, under the European Commission's standard contractual
 clauses. Anthropic uses it only to answer, not to train its models, and deletes it within 30 days;
