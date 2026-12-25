@@ -8,9 +8,9 @@
 </head>
 <body>
 <main>
-<nav><a href="index.html">Assistenza</a><a href="privacy.html">Privacy</a><a href="#english">English</a></nav>
+<nav><a href="index.html">Assistenza</a><a href="assistenza.html">Domande frequenti</a><a href="termini.html">Termini</a><a href="privacy.html">Privacy</a><a href="#english">English</a></nav>
 <h1>Informativa sulla privacy</h1>
-<p class="sotto">Gym Time · aggiornata il 24 dicembre 2026</p>
+<p class="sotto">Gym Time · aggiornata il 25 dicembre 2026</p>
 
 <p>Gym Time non mostra pubblicità e non usa servizi di analisi o di tracciamento pubblicitario. Il sito del
 trainer usa, solo per entrare e per la sicurezza, strumenti di Google e Apple (vedi «Dal computer»).</p>
@@ -27,23 +27,9 @@ Framework UE-USA e dalle clausole contrattuali standard). Servono solo a farti a
 riconoscerti su tutti i tuoi dispositivi, e restano finché non elimini l'account da
 <strong>Impostazioni › Profilo e account</strong>. Eliminandolo spariscono dal server anche il tuo
 ID pubblico, i codici dati agli amici, il tuo posto nei club, i dati del collegamento con Eat Time, la copia
-cifrata dei dati di salute e, se li hai, i conti dell'IA e delle ricerche negli studi.</p>
+cifrata dei dati di salute e, se li hai, i conti dell'IA, delle ricerche negli studi e del meteo e le risposte dell'IA che hai segnalato dall'app. Cosa si cancella,
+cosa resta e come chiederlo anche senza l'app: <a href="elimina-account.html">Eliminare l'account e i dati</a>.</p>
 
-<!-- SPENTO (23/12/2026): la vendita è spenta. Togliere il commento quando si accendono gli abbonamenti.
-<h3>Abbonamenti e prova gratuita</h3>
-<p>Gli acquisti si fanno con l'App Store: il pagamento lo gestisce Apple, secondo la sua informativa, e
-Gym Time non riceve né il nome né i dati della carta. L'app manda al nostro server (Google Firebase,
-Milano) la transazione firmata da Apple e, per i rinnovi, le informazioni di rinnovo firmate: il server le
-controlla e tiene, legati al tuo account, il piano (senza IA o con IA, prova compresa), il prodotto,
-la data di acquisto, le scadenze (compreso l'eventuale periodo di tolleranza), l'identificativo
-dell'abbonamento e se l'acquisto è vero o di prova.</p>
-<p><strong>A cosa servono:</strong> ad aprire le funzioni che hai comprato e a far valere un abbonamento per
-un account alla volta (art. 6.1.b del GDPR).</p>
-<p><strong>Per quanto:</strong> finché hai l'account; quando lo elimini questi dati vengono cancellati dal
-server. Apple conserva i suoi secondo la sua informativa.</p>
-<p><strong>Disdetta:</strong> l'abbonamento si disdice con Apple, dalle Impostazioni di iPhone o iPad ›
-il tuo nome › Abbonamenti. Eliminare l'account o l'app non lo disdice.</p>
--->
 
 <h3>Quanto usi l'app</h3>
 <p>Con l'account fatto, l'app tiene per ogni giorno alcuni numeri: quanto tempo è rimasta aperta,
@@ -67,7 +53,7 @@ stanno su Google Firebase (server in Europa) e le cancelliamo quando l'immagine 
 <h3>Protezione da richieste false</h3>
 <p>Per assicurarsi che a Firebase scrivano solo l'app e il sito di Gym Time, il telefono usa App Attest di Apple e
 Firebase App Check di Google: un controllo che il dispositivo e l'app sono autentici. Sul Mac, dove
-App Attest non c'è, al suo posto l'app usa DeviceCheck di Apple: un gettone anonimo, generato da Apple,
+App Attest non c'è, al suo posto l'app usa DeviceCheck di Apple: un gettone generato da Apple, senza il tuo nome né il tuo account,
 che l'app manda a Firebase App Check e che Google fa verificare ad Apple. DeviceCheck controlla che la
 richiesta venga da un dispositivo Apple vero, non l'integrità dell'app: sul Mac il controllo è più debole
 che sul telefono. Né l'uno né l'altro
@@ -88,14 +74,10 @@ sotto). Puoi cancellare la copia in qualsiasi momento da
 <strong>Impostazioni › Dati e backup</strong>.</p>
 
 <h3>Google Drive</h3>
-<p>In alternativa a iCloud puoi tenere la copia sul tuo Google Drive. Gym Time chiede a Google solo il
-permesso <code>drive.appdata</code>: una cartella nascosta che vede soltanto Gym Time, mentre l'app non
-può vedere né modificare gli altri tuoi file. Lì vanno i dati della sincronizzazione iCloud e in più,
-perché la copia l'hai scelta tu ed è solo tua, il battito degli allenamenti e i dati del corpo presi da
-Salute; tutto nel tuo spazio Google, a cui lo sviluppatore non ha accesso; il gettone che permette l'accesso resta nel
-portachiavi del telefono. Puoi scollegare Drive ed eliminare la copia da
-<strong>Impostazioni › Dati e backup › Sincronizzazione</strong>, oppure togliere il permesso dal tuo
-account Google.</p>
+<p>Solo su iPhone e iPad, in <strong>Impostazioni › Dati e backup › Sincronizzazione</strong>, al posto di iCloud puoi
+scegliere il tuo Google Drive (su Android per ora non c'è): la copia sta in una cartella nascosta che vede soltanto Gym
+Time (permesso <code>drive.appdata</code>), contiene anche il battito degli allenamenti e i dati del corpo presi da
+Salute, senza una cifratura aggiunta da Gym Time, lo sviluppatore non vi ha accesso e la elimini dalla stessa pagina.</p>
 <p>L'uso e il trasferimento ad altre app delle informazioni ricevute dalle API di Google rispettano le
 <a href="https://developers.google.com/terms/api-services-user-data-policy">Norme sui dati utente dei
 servizi API di Google</a>, compresi i requisiti di Uso limitato (Limited Use).</p>
@@ -107,15 +89,62 @@ allenamenti delle altre app, le calorie dell'Apple Watch, VO2max e ossigeno nel 
 se li scegli tu, le ore di sonno (per il Percorso) e vita e massa grassa scritte in Salute dall'app di un
 metro o di un plicometro che indichi tu. Senza
 il consenso Gym Time non legge e non scrive in Salute. Questi dati restano sul telefono e non vanno in
-iCloud. Escono solo verso chi scegli tu: la tua copia su Google Drive, se la usi, la copia cifrata dei dati di
-salute, se la accendi, e il tuo allenatore, se ne hai uno (cifrati, vedi «Amici e club»). Gli allenamenti
+iCloud. Escono solo verso chi scegli tu: la copia descritta in «Google Drive», se la usi, la copia cifrata dei dati di
+salute, se la accendi, Eat Time, se la colleghi, il tuo allenatore, se ne hai uno (cifrati, vedi «Amici e club»), un
+amico in un duello «Pesato sul peso corporeo» (solo il peso, cifrato) e l'IA, per quello che accendi. Gli allenamenti
 delle altre app (per esempio Strava o Garmin) si vedono nel Calendario e contano per record, chilometri e
 calorie come quelli di Gym Time, ma restano sul telefono: non vanno nel diario, in iCloud né agli amici. Non servono a pubblicità né a profilazione. A Claude
 battito, peso, altezza e sonno vanno solo se li accendi in «Cosa parte»; gli allenamenti delle altre app solo
-per scrivere una scheda o per un report di Spot (vedi «Intelligenza artificiale»).</p>
+se accendi «Allenamenti di Salute» (vedi «Intelligenza artificiale»).</p>
+
+<h3 id="connessione-salute">Connessione Salute (Health Connect), su Android</h3>
+<p>Su Android, al posto di Salute c'è Connessione Salute (Health Connect) di Google. Gym Time la usa solo se
+hai dato il consenso ai dati sulla salute (vedi sotto) e tocchi <strong>Collega Health Connect</strong>: i
+permessi li scegli tu, uno per uno, nella finestra di Android. Puoi dire di no a uno o a tutti: il resto dell'app
+funziona.</p>
+<p><strong>Cosa legge, e a cosa serve:</strong></p>
+<ul>
+<li><strong>Peso e altezza:</strong> per riempire il profilo e calcolare le calorie e i chili degli esercizi a corpo
+libero; il peso anche per i progressi del corpo.</li>
+<li><strong>Massa grassa:</strong> per i progressi del corpo, solo dall'app che indichi tu.</li>
+<li><strong>Allenamenti delle altre app</strong>, con distanza, calorie, battito, dislivello, passi, cadenza,
+velocità e potenza: per mostrarli nel Calendario e nelle statistiche, con ritmo e parziali. Il percorso sulla mappa di
+un'altra app si legge un'uscita alla volta, dopo un tuo sì.</li>
+<li><strong>Battito e calorie</strong> scritti da un orologio o da una fascia durante i tuoi allenamenti: per zone,
+recuperi e confronto con la nostra stima.</li>
+<li><strong>VO2max e ossigeno nel sangue:</strong> per l'andamento nei progressi del cardio.</li>
+<li><strong>Sonno:</strong> le ore dormite, solo se accendi «Sonno da Health Connect», per il Percorso.</li>
+<li><strong>Ciclo mestruale:</strong> i giorni delle mestruazioni. Il permesso si chiede a parte, solo a chi usa la
+pagina del ciclo (vedi «Ciclo mestruale»).</li>
+<li><strong>Dati più vecchi di 30 giorni:</strong> per non perdere progressi e record di prima.</li>
+</ul>
+<p><strong>Cosa scrive:</strong> gli allenamenti fatti con Gym Time, con calorie stimate, distanza e percorso; peso,
+altezza e massa grassa che scrivi tu; il battito misurato durante l'allenamento da una fascia o da un orologio
+collegati a Gym Time.</p>
+<p><strong>Dove vanno:</strong> restano sul telefono. Non vanno nel backup automatico di Google (vedi
+«<a href="#android">Gym Time su Android</a>»). Escono solo verso chi scegli tu: la copia cifrata dei dati di salute, il tuo allenatore
+(cifrati), un amico in un duello «Pesato sul peso corporeo» (solo il peso, cifrato) e il coach basato su Claude, o
+l'altra IA che scegli in «La tua IA», che riceve solo quello che accendi in «Cosa parte». Gli allenamenti delle altre app non vanno agli amici.</p>
+<p><strong>Per quanto:</strong> quello che Gym Time ha letto resta nell'app finché non lo cancelli o non togli l'app.
+Quello che ha scritto resta in Connessione Salute anche se elimini l'account: lo cancelli da lì. Puoi togliere i
+permessi quando vuoi dalle impostazioni di Android, cercando «Connessione Salute»: da quel momento Gym Time non legge
+e non scrive più. Se togli il consenso dentro Gym Time succede lo stesso, subito.</p>
+<p><strong>Uso limitato:</strong> l'uso delle informazioni ricevute da Connessione Salute rispetta le
+<a href="https://support.google.com/googleplay/android-developer/answer/9888170#ahp">norme di Google Play sulle
+autorizzazioni di Connessione Salute</a> (Health Connect Permissions policy), compresi i requisiti di Uso limitato
+(Limited Use). Usiamo questi dati solo per le funzioni che vedi nell'app. Non li vendiamo, non li usiamo per
+pubblicità, né per valutare crediti o prestiti, e non li passiamo a chi vende dati. Li trasferiamo solo come scritto
+qui sopra, col tuo consenso, oppure se lo impone la legge o per motivi di sicurezza. Noi non li leggiamo, salvo se ce
+li mandi tu, per esempio segnalando una risposta dell'IA.</p>
+
+<h3>Ciclo mestruale</h3>
+<p>Se lo accendi, puoi segnare i giorni di inizio del ciclo, o prenderli da Salute o da Connessione Salute. È un dato
+sulla salute: si usa solo con il consenso, resta sul telefono (su iPhone anche nelle sue copie di sicurezza) e va al coach solo se
+accendi «Ciclo mestruale» in «Cosa parte», spento di partenza: partono il giorno e la fase di oggi, quando è previsto il prossimo, la durata
+tipica e degli ultimi cicli, la regolarità e, se servono a rispondere in chat, i giorni d'inizio degli ultimi mesi.</p>
 
 <h3>Dati sulla salute e consenso</h3>
-<p>Peso, misure e foto dei progressi, battito, respiro, check-in mandati all'allenatore e i dati letti
+<p>Peso, misure e foto dei progressi, battito, respiro, ciclo mestruale, check-in mandati all'allenatore e i dati letti
 da Salute sono dati relativi alla salute (art. 9 del GDPR). L'app li usa solo con il tuo
 <strong>consenso esplicito</strong> (art. 9.2.a), che chiede separatamente al primo avvio. Senza
 consenso queste funzioni restano spente e il resto dell'app funziona: schede, timer, diario, serie e
@@ -130,12 +159,12 @@ respiro serie per serie; calorie stimate; chili degli esercizi a corpo libero e 
 peso corporeo» con un amico; progressi del corpo (misure e foto); lo scambio con Salute; i check-in al
 tuo allenatore.</p>
 <p><strong>Telefono e copie:</strong> restano sul telefono e nelle copie che scegli: in iCloud senza il
-battito e i dati presi da Salute, su Google Drive tutti; battito, respiro, VO2max e ossigeno nel sangue
+battito e i dati presi da Salute, nella copia descritta in «Google Drive» tutti; battito, respiro, VO2max e ossigeno nel sangue
 anche nella copia cifrata, se la accendi.</p>
 <p><strong>Salute:</strong> se l'hai collegata, l'app ci scrive gli allenamenti, le loro calorie e il
 peso, e ne legge i dati (vedi «Salute»).</p>
-<p><strong>Allenatore:</strong> se ne hai uno, riceve le tue sedute con battito, respiro e peso, e i
-check-in, cifrati (vedi «Amici e club»).</p>
+<p><strong>Allenatore:</strong> se ne hai uno, riceve le tue sedute con battito, respiro e peso, e i check-in, cifrati (vedi «Amici e club»);
+i totali giornalieri dell'alimentazione da Eat Time solo se li accendi nella sua pagina.</p>
 <p><strong>Amici:</strong> nessun dato sulla salute; solo in un duello «Pesato sul peso corporeo»
 l'amico riceve il tuo peso, cifrato.</p>
 <p><strong>Claude:</strong> solo quello che accendi uno per uno in <strong>Impostazioni › Intelligenza
@@ -179,10 +208,22 @@ l'interruttore: le copie vengono cancellate dal server. Vengono cancellate anche
 dati sulla salute o se elimini l'account. Google le tratta per conto del titolare, come responsabile del
 trattamento.</p>
 
+<h3>Collegamento con Eat Time</h3>
+<p>Su iPhone e iPad puoi collegare Gym Time a Eat Time, la nostra app per l'alimentazione, da <strong>Impostazioni ›
+Privacy e consensi › Collega a Eat Time</strong>. È spento di partenza, vuole il consenso ai dati sulla salute e ogni
+invio si accende a parte. Gym Time può mandare il profilo (sesso, anno di nascita, altezza, peso, obiettivo, attività),
+il Percorso in breve e, per ogni giorno, se ti sei allenato, minuti, calorie stimate e gruppi muscolari. Può ricevere
+calorie, nutrienti e numero di pasti di ogni giorno, le abitudini alimentari e il profilo. Totali e
+abitudini vanno all'IA solo se accendi «Alimentazione da Eat Time» in «Cosa parte»; i totali vanno al tuo allenatore
+solo se li accendi nella sua pagina. I dati passano da Google
+Firebase (database a Milano) cifrati con una chiave che hanno solo i tuoi dispositivi: né Google né lo sviluppatore
+possono leggerli. Base giuridica: il tuo consenso esplicito. Spegnendo, quello che Gym Time ha mandato si cancella dal
+server; eliminando l'account si cancella tutto il collegamento.</p>
+
 <h3>Uscite all'aperto e posizione</h3>
 <p>Durante una corsa, una camminata, un'uscita in bici o una partita registrata col telefono, l'app usa la
 posizione (anche a schermo spento) solo finché l'uscita è in corso, e la spegne alla fine. Il percorso
-resta sul telefono, in Salute e nella tua copia Google Drive, se la usi; su iCloud l'uscita va senza la mappa, che
+resta sul telefono, in Salute o in Connessione Salute e, se la usi, nella copia descritta in «Google Drive»; su iCloud l'uscita va senza la mappa, che
 arriva sugli altri tuoi dispositivi solo con la copia cifrata dei dati di salute. Agli amici e al
 tuo allenatore va solo se accendi «Percorso delle uscite all'aperto» nella loro pagina («Cosa vede di te»,
 spento di partenza): partono gli ultimi tre percorsi, con meno punti, cifrati come il resto (vedi «Amici e
@@ -190,7 +231,7 @@ club»).</p>
 <p><strong>Meteo dell'uscita:</strong> per mostrarti temperatura, vento e condizioni a fine uscita, l'app chiede
 il meteo ad Apple (servizio Apple Meteo, WeatherKit) con la posizione approssimata del punto di partenza,
 arrotondata a circa un chilometro, all'inizio e alla fine dell'uscita. Il percorso non parte. Da iPhone e iPad la
-richiesta va direttamente ad Apple. Su Android passa da un nostro server (Google Firebase, Milano): gli arriva con il
+richiesta va direttamente ad Apple. Su Android passa da un nostro server (Google Firebase, Milano): la posizione gli arriva già arrotondata, con il
 tuo account, che serve a contare le richieste del giorno, e il server chiede il meteo ad Apple senza dire chi sei. Il
 server non salva la posizione: la risposta resta nella sua memoria al massimo dieci minuti, e del tuo account resta
 solo il numero di richieste del giorno. I numeri del meteo non vengono conservati: nell'uscita resta solo un giudizio
@@ -203,12 +244,25 @@ tempo vengono cifrati sul tuo telefono con il codice di ognuno di quegli amici e
 Firebase (database a Milano), dove né Google né lo sviluppatore possono leggerli; li vedono solo loro,
 nella loro app. A fine uscita, o se la scarti, vengono cancellati dal server.</p>
 
+<h3 id="google-maps">Mappe di Google, su Android</h3>
+<p>Su Android la mappa sotto il percorso di un'uscita è di Google Maps. Si carica solo quando apri una pagina con la
+mappa. Per disegnarla il telefono chiede a Google la zona da mostrare, e Google riceve l'indirizzo di rete, modello e
+sistema del telefono, un identificativo tecnico, i movimenti e gli zoom sulla mappa ed eventuali errori. La linea del
+percorso la disegna l'app sul telefono: a Google non mandiamo il tuo nome, il tuo account Gym Time né gli allenamenti.
+Per questi dati valgono le <a href="https://policies.google.com/privacy">Norme sulla privacy di Google</a> e i
+<a href="https://maps.google.com/help/terms_maps/">Termini aggiuntivi di Google Maps</a>. Su iPhone e iPad la mappa è
+di Apple.</p>
+
 <h3>Luogo dell'allenamento</h3>
 <p>Se non lo spegni (<strong>Impostazioni › Allenamento › Luogo dell'allenamento</strong>), quando
-salvi un allenamento l'app chiede la posizione una volta sola e ne ricava, con il servizio di mappe di
-Apple, il nome del posto (per esempio «McFit, Milano»). Si salva solo il nome, mai le coordinate: resta
-nel tuo diario e nella tua copia iCloud o Google Drive, e non viene mandato né agli amici né
+salvi un allenamento l'app chiede la posizione una volta sola e ne ricava il nome del posto (per esempio «McFit, Milano»)
+con il servizio di mappe di Apple o, su Android, con quello del telefono, di solito di Google, che riceve le coordinate. Si salva solo il nome, mai le coordinate: resta
+nel tuo diario e, su iPhone, nella copia che hai acceso, e non viene mandato né agli amici né
 all'allenatore.</p>
+<p><strong>E all'IA:</strong> dalla versione 1.8 (47) il nome del posto non parte. Quando serve al coach, per esempio
+se non è il posto solito, parte solo di che tipo è («Hotel»), se il nome lo dice. Nelle versioni precedenti, se il
+posto non era quello solito, il suo nome partiva con il commento di Coach AI, e per chi si allena a casa può essere
+l'indirizzo: aggiorna l'app, oppure spegni «Luogo dell'allenamento».</p>
 
 <h3>Amici e club</h3>
 <p>Quello che condividi con un amico o con un club viene cifrato sul tuo dispositivo con un codice che
@@ -267,15 +321,44 @@ account: vedi la <a href="privacy-trainer.html">privacy del sito del trainer</a>
 <h3>Notifiche degli amici</h3>
 <p>Quando un amico ti scrive o reagisce a un allenamento, la notifica passa dal database pubblico di
 iCloud: contiene solo un codice derivato dal tuo indirizzo amico e il tipo di avviso, senza nomi né
-contenuti.</p>
+contenuti. Una copia dell'avviso, con l'identificativo dell'account di chi lo manda, sta anche su Google Firebase
+(Milano) e si cancella con l'account. Su Android vedi qui sotto.</p>
+
+<h3 id="android">Gym Time su Android: le altre differenze</h3>
+<ul>
+<li><strong>Copie:</strong> per ora non c'è una copia in cloud di allenamenti, schede e misure: stanno solo sul telefono, e
+ogni giorno l'app ne fa una copia di sicurezza lì. Il backup automatico di Google non contiene i dati di Gym Time. Da
+Android 12, se configuri un telefono nuovo copiando i dati direttamente da quello vecchio, possono passare anche quelli
+di Gym Time, compresi quelli sulla salute, ma non quelli dei clienti di una palestra. Se togli l'app senza averli
+esportati, si perdono.</li>
+<li><strong>Chiave della copia cifrata:</strong> sta sul telefono. Va nel backup di Google solo se il telefono la cifra
+in modo che Google non possa leggerla; altrimenti passa solo da un telefono all'altro.</li>
+<li><strong>Notifiche degli amici:</strong> passano da Google (Firebase Cloud Messaging). Sul nostro server Firebase
+teniamo il gettone delle notifiche del telefono, i codici degli amici senza i loro nomi, i tipi di avviso scelti e la lingua,
+senza il tuo account.</li>
+<li><strong>Protezione da richieste false:</strong> al posto di App Attest c'è Play Integrity di Google, che controlla
+che l'app e il telefono siano autentici.</li>
+<li><strong>Accedi con Apple:</strong> la risposta di Apple (con il nome, se lo dai) passa da una nostra funzione, che
+la rimanda all'app e non salva niente.</li>
+<li><strong>Dettatura:</strong> la fa il riconoscimento vocale del telefono, di solito quello di Google: l'audio può
+essere elaborato sui suoi server, secondo le impostazioni del telefono.</li>
+<li><strong>Fogli e foto da leggere:</strong> il testo si legge sul telefono con ML Kit di Google; le immagini non
+vanno a Google, che riceve solo dati tecnici sul telefono e sull'uso.</li>
+<li><strong>Calendario:</strong> solo se lo accendi, l'app scrive e aggiorna appuntamenti e allenamenti nel calendario
+del telefono. Quello che c'è nel calendario non ci viene mandato.</li>
+<li><strong>Quanto usi l'app:</strong> su Android i numeri descritti in «Quanto usi l'app» non si raccolgono; restano i
+conti delle richieste all'IA, al meteo e alle ricerche negli studi, che servono per i limiti.</li>
+</ul>
 
 <h3>Perché e per quanto</h3>
 <p>I dati servono a darti il servizio che chiedi (art. 6.1.b del GDPR): accedere, sincronizzare,
 allenarti con amici, club e palestre; quelli sulla salute, in più, con il tuo consenso (art. 9.2.a, vedi
 sopra). Restano finché usi l'app: l'account fino alla sua eliminazione, quello
 che condividi finché lo togli o elimini l'account. Apple (iCloud, Accedi con Apple, App Attest, DeviceCheck) e
-Google (Firebase Authentication, Firestore, App Check e, se lo scegli, Google Drive) e, per le funzioni
-con Claude, Anthropic li trattano per conto del titolare come responsabili del trattamento.</p>
+Google (Firebase Authentication, Firestore, App Check, Cloud Messaging e, su iPhone, se lo scegli, Google Drive) e, per le
+funzioni con Claude, Anthropic li trattano per conto del titolare come responsabili del trattamento. Google Maps e i
+servizi di sistema di Android (passaggio a un telefono nuovo, nome del posto, dettatura) seguono invece le norme sulla privacy di Google o del
+produttore del telefono.</p>
 
 <h3>Microfono e fotocamera</h3>
 <p>Usati solo se li attivi tu: il microfono per contare i respiri, elaborato sul dispositivo e mai
@@ -291,17 +374,22 @@ manda solo quello che le serve.</p>
 <p><strong>Cosa sa chi:</strong> le richieste all'IA di Gym Time passano da un nostro server (Google
 Firebase, Milano). Al server arrivano con il tuo account, che serve a controllare che tu possa usare l'IA,
 a far valere i limiti e a contare la spesa. Il server le inoltra ad Anthropic con la chiave di Gym Time,
-uguale per tutti, senza il tuo account, la tua email o il tuo nome: Anthropic non sa chi le manda e vede
-l'indirizzo di rete del nostro server, non il tuo. Il server non salva il testo, le foto né le risposte;
+uguale per tutti, senza aggiungere il tuo account, la tua email o il tuo nome: Anthropic non sa chi le manda e vede
+l'indirizzo di rete del nostro server, non il tuo. Dal contenuto però, in casi rari, una persona potrebbe essere
+riconosciuta: da un nome raro, da una storia particolare, da quello che si legge in una foto. Il server non salva il testo, le foto né le risposte;
 come per ogni collegamento a internet, restano per un periodo limitato i registri tecnici di Google, con
-l'indirizzo di rete. L'età parte in fasce («35–39 anni»), mai l'anno di nascita; il nome del secondo posto
-in cui ti alleni resta sul telefono.</p>
+l'indirizzo di rete. L'età parte in fasce («35–39 anni»), l'app non manda l'anno di nascita. Per il nome del
+posto in cui ti alleni vedi «Luogo dell'allenamento».</p>
 <p><strong>Eat Time:</strong> anche le richieste all'IA di Eat Time, l'altra nostra app, fatte con lo stesso
 account passano da questo server, con le stesse regole: il server non salva il testo, le foto né le
 risposte, e il tetto di spesa al mese è uno solo per le due app. Con una tua chiave di Anthropic partono
-invece dal telefono, senza passare dal server.</p>
+invece dal telefono, senza passare dal server. Il filtro descritto in «Nomi e contatti» è di Gym Time: Eat Time per
+ora non ce l'ha, quindi lì non scrivere nomi né contatti.</p>
 <p><strong>Leggere una scheda:</strong> quando scegli una foto o un PDF sotto «Con Claude, subito»,
-partono la foto o il PDF, così come sono: se c'è un nome o un volto, coprilo prima.</p>
+parte tutto quello che ci si legge: se c'è un nome o un volto, coprilo prima. La foto parte senza i dati nascosti
+(posizione, data, telefono). Il PDF parte com'è, con i suoi dati nascosti (autore, titolo, date); su iPhone, iPad e
+Mac, dalla versione 1.8 (47), l'app li toglie prima, se riesce ad aprire il file. Nelle pagine di un PDF può esserci
+anche testo che a occhio non si vede: parte anche quello.</p>
 <p><strong>Cercare e aggiungere esercizi:</strong> con «Cerca con l'IA» e «Aggiungi con l'IA» parte la
 frase che scrivi o detti e l'elenco degli esercizi (quelli dell'app e quelli che hai creato tu).</p>
 <p><strong>Scrivere una scheda:</strong> quando tocchi «Scrivila con Claude» nel questionario, partono le
@@ -336,7 +424,7 @@ che non vuoi mandare (l'app lo chiede sempre, e i PDF diventano immagini, così 
 oltre i 6 fogli il telefono, senza rete, legge il testo da quelle immagini già oscurate e manda il testo al
 posto dell'immagine); le foto non restano nell'app. Un referto o un altro documento medico parte solo con il
 consenso e «Limiti, dolori e sonno» acceso. Di ogni documento (un referto, una scheda, un riepilogo) il coach
-salva un riassunto breve, senza nomi né codici, in «Quello che il coach sa», dove lo leggi, lo correggi o lo
+salva un riassunto breve (gli chiediamo di non ricopiarci nomi né codici) in «Quello che il coach sa», dove lo leggi, lo correggi o lo
 cancelli; con «Limiti, dolori e sonno» spento, le righe del riassunto su dolori e limiti non vengono rimandate all'IA (salvo quanto scritto in «Dati sulla salute»); il riassunto sta con il resto del diario, anche nel tuo iCloud se la sincronizzazione è accesa. Il Percorso, con la chat col coach, i suoi appunti e la sua memoria, sta sul telefono e, dal
 10 novembre 2026, anche nel tuo iCloud privato, così lo ritrovi uguale su iPhone e iPad: compresi limiti,
 dolori, sonno ed energia che scrivi tu. Restano solo sul telefono i dati letti da Salute o dai sensori
@@ -346,15 +434,27 @@ dispositivi quando si collegano; resta solo un segno con un codice e le date, ch
 coach propone un programma: non decide nulla al tuo posto, puoi cambiarlo o non seguirlo, e non è un
 medico.</p>
 <p><strong>Dati sulla salute:</strong> battito, respiro, peso (con le calorie stimate, che partono dal
-peso), misure (altezza, circonferenze, massa grassa), «Limiti, dolori e sonno», «Allenamenti di Salute»
-e «Sonno da Salute» (le ore dormite per notte) partono solo se hai dato
-il consenso ai dati sulla salute e li accendi uno per uno in <strong>Impostazioni › Intelligenza
-artificiale › Cosa parte</strong>, dove sono spenti di partenza. Le foto dei progressi non partono mai.
+peso), misure (altezza, circonferenze, massa grassa), «Limiti, dolori e sonno», «Allenamenti di Salute», «Sonno da Salute» (le ore dormite per notte), «Ciclo mestruale»
+(vedi «Ciclo mestruale») e «Alimentazione da Eat Time» (i totali di ogni giorno: calorie, nutrienti, pasti segnati,
+verdura e frutta; e le abitudini alimentari scritte in Eat Time, per esempio «vegetariano»; non l'elenco di quello che
+hai mangiato) partono solo se hai dato il consenso ai dati sulla salute e li accendi uno per uno in
+<strong>Impostazioni › Intelligenza artificiale › Cosa parte</strong>, dove sono spenti di partenza. Restano le due
+eccezioni scritte in «Dati sulla salute e consenso»: quello che dici tu al coach e i segnali seri. Le foto dei progressi non partono mai.
 Lo stesso vale per il testo che porti tu in un'altra IA.</p>
-<p><strong>Nomi e contatti:</strong> l'app non li mette mai nelle richieste; se ne hai scritto uno in una
-nota, nel nome di una scheda o in una domanda, il tuo nome, il tuo ID e quelli di clienti, amici e
-colleghi diventano «[nome]», ed email, numeri di telefono e link diventano «[email]», «[telefono]» e
-«[link]». Foto e PDF partono come li hai lasciati: quello che copri di nero non parte.</p>
+<p><strong>Nomi e contatti:</strong> l'app non mette nelle richieste il tuo nome, la tua email né il tuo account.
+Possono esserci in quello che scrivi tu: una nota, il nome di una scheda, una domanda. Dalla versione 1.8 (47) un
+filtro sul telefono, prima dell'invio, toglie dal testo quelli che riconosce: nomi (il tuo, quelli di clienti, amici,
+colleghi e allenatori, e i nomi di battesimo più comuni), club, posti dove ti sei allenato, ID, email, telefoni, link,
+indirizzi di casa, codice fiscale, IBAN, numeri di carta e data di nascita. Al loro posto parte un segnaposto, per
+esempio «[nome]».</p>
+<p><strong>Cosa può sfuggire al filtro:</strong> un nome raro o che l'app non conosce, un nome scritto minuscolo, un
+dato scritto a parole, una targa o il numero di un documento, un fatto che da solo dice chi sei: non scriverli. Il
+filtro non legge dentro le foto e le pagine dei PDF: parte quello che ci si legge. Negli allegati della chat, quello
+che copri di nero non parte.</p>
+<p><strong>Nelle versioni precedenti</strong> si tolgono solo il tuo nome, il tuo ID, i nomi di clienti, amici e
+colleghi, email, telefoni e link. Inoltre al coach del Percorso può partire il nome del tuo allenatore, se è scritto
+in un allenamento in calendario, e al commento il nome del posto (vedi «Luogo dell'allenamento»). Conviene aggiornare
+l'app.</p>
 <p><strong>Spegnere:</strong> in <strong>Impostazioni › Intelligenza artificiale</strong> spegni tutto
 con un interruttore, oppure una funzione alla volta; una funzione spenta sparisce dall'app. Per leggere
 o scrivere una scheda resta la strada senza Claude: l'app prepara il testo e sei tu a portarlo nell'IA
@@ -372,16 +472,21 @@ trainer gli scrive una scheda con Claude, solo con il consenso all'IA che il cli
 soli dati sulla salute che il cliente ha scelto lì. Il commento scritto per un atleta arriva anche al
 suo allenatore, se ne ha uno. Le richieste per un cliente passano dal server di Gym Time con l'account del
 trainer, che serve per limiti e spesa; il server non le salva.</p>
+<p><strong>Il punto sul cliente</strong> è una funzione in prova, non ancora aperta a tutti: l'IA legge come va un
+cliente e prepara un riassunto che vede solo il trainer. Vale lo stesso consenso. Partono sedute e appuntamenti,
+carichi, la scheda in uso, il pacchetto di sedute, le note delle sedute, gli appunti e il metodo del trainer; l'app
+non ci mette il nome del cliente. I check-in (sonno, energia, dolori e note, e il peso se l'ha scelto) e le frasi
+sulla salute partono solo se il cliente ha scelto di condividere limiti e dolori.</p>
 <p><strong>La tua IA:</strong> in Impostazioni › Intelligenza artificiale › «La tua IA» scegli chi
 risponde alle funzioni con l'IA. Con <strong>Claude e una tua chiave</strong> di Anthropic le richieste
 partono sul tuo conto Anthropic, alle tue condizioni con Anthropic. Con <strong>un altro servizio</strong>
 (per esempio OpenAI, Mistral, OpenRouter, Google Gemini) le stesse richieste, con gli stessi dati che hai
-acceso in «Cosa parte» e senza il tuo nome, vanno a quel servizio, sul tuo conto e alle sue condizioni:
+acceso in «Cosa parte» e con lo stesso filtro sui nomi, vanno a quel servizio, sul tuo conto e alle sue condizioni:
 lo scegli e lo paghi tu, e quel rapporto è fra te e il servizio. Con <strong>un'IA sul tuo computer</strong>
 (per esempio LM Studio o Ollama) le richieste vanno al tuo computer, nella rete di casa o con un
 collegamento privato come Tailscale, senza passare da Gym Time né da altri servizi. In questi casi le
-richieste partono dal telefono senza passare dal nostro server: Gym Time non le vede e non le conta nei
-suoi costi. Con il profilo di un cliente della palestra
+richieste partono dal telefono senza passare dal nostro server: Gym Time non le vede e non le conta nei suoi costi.
+Con una tua chiave, il servizio sa di chi è il conto. Con il profilo di un cliente della palestra
 aperto, i suoi dati vanno sempre e solo a Claude, come dice il consenso che ha firmato: mai al servizio
 che il trainer ha scelto per sé.</p>
 <p><strong>A chi e per quanto:</strong> per usare Claude serve l'accesso a Gym Time. I dati vanno,
@@ -395,24 +500,39 @@ lungo (fino a 2 anni).</p>
 <h3>Ricerca negli studi (PubMed)</h3>
 <p>Quando le fonti di Gym Time non bastano a rispondere a una domanda tecnica nella chat del Percorso, il
 coach può chiedere una ricerca su PubMed, il catalogo pubblico di studi scientifici della National Library
-of Medicine degli Stati Uniti. La ricerca la fa il nostro server, non il modello: partono solo da due a cinque
-parole sul tema, in inglese (per esempio «knee, rehabilitation»), mai il tuo nome, la tua email, la tua età, i
-tuoi dati sulla salute o il tuo account; l'app e il server le controllano prima. PubMed vede l'indirizzo del
-nostro server, non il tuo. Teniamo quante ricerche fai ogni giorno, al massimo cinque, per il limite, ma non
-cosa cerchi; le parole di una ricerca e gli studi trovati restano 30 giorni in una copia senza nessun legame
-con te, così la stessa ricerca non torna su PubMed. Gli studi trovati vanno al modello che risponde, insieme
-alla tua domanda, come il resto della conversazione; titolo e conclusione degli studi, senza nessun dato tuo,
+of Medicine degli Stati Uniti. La ricerca la fa il nostro server, non il modello: partono solo da due a cinque parole sul tema, scelte dal coach, in
+inglese (per esempio «knee, rehabilitation»). L'app e il server le controllano prima: niente numeri, e l'app ferma la
+ricerca se ci trova il nome o l'email del tuo account. A PubMed non mandiamo il tuo account, e vede l'indirizzo del
+nostro server, non il tuo. Teniamo quante ricerche fai ogni giorno, al massimo cinque, per il limite, ma non cosa
+cerchi. Le parole di una ricerca e gli studi trovati restano fino a 30 giorni in una copia non collegata a te, così la
+stessa ricerca non torna su PubMed; poi si cancellano da soli. Gli studi trovati vanno al modello che risponde, insieme
+alla tua domanda, come il resto della conversazione; titolo e conclusione degli studi, senza le parole cercate né chi ha cercato,
 finiscono in un elenco che controlliamo per aggiungerli alle fonti verificate. Puoi spegnere la ricerca in
 Percorso › Impostazioni del percorso › «Ricerca negli studi».</p>
 
 <h3>Segnalare una risposta dell'IA</h3>
-<p>Tenendo premuta una risposta del coach o dell'assistente puoi scegliere «Segnala questa risposta». Dopo
-un avviso che chiede il tuo consenso, si apre una mail già scritta verso l'indirizzo qui sopra, con la
-conversazione e i dettagli tecnici di quella risposta: la richiesta mandata all'IA e la risposta com'è
-arrivata. Ci possono essere dati sulla tua salute e sui tuoi allenamenti. Parte solo se la mandi tu, dalla
-tua app di posta; serve solo a verificare la risposta e correggere l'app, e si cancella quando la
-verifica è finita. Per poterla allegare, il telefono tiene gli ultimi 15 scambi con l'IA, solo sul
-dispositivo.</p>
+<p>Tenendo premuta una risposta del coach o dell'assistente puoi scegliere «Segnala questa risposta».</p>
+<p><strong>Dentro l'app</strong> (dalla versione 1.8 (47), se hai un account): la mandi da un foglio. Al nostro server
+(Google Firebase, Milano) arrivano il motivo che scegli, la nota che scrivi, se era il coach o l'assistente, la lingua
+e la versione dell'app. Il testo della risposta parte solo se accendi «Allega il testo della risposta»: può contenere
+dati sulla tua salute, e accendendolo ci dai il consenso a leggerlo per questo scopo. Non partono il tuo nome, la tua
+email né la conversazione, salvo quello che scrivi tu nella nota. Accanto alla segnalazione teniamo l'identificativo
+del tuo account, solo per contarle (al massimo 10 al giorno) e per cancellarle con l'account. Le leggiamo per
+verificare la risposta e correggere l'app (interesse legittimo). Si cancellano da sole entro 90 giorni, o prima se
+elimini l'account.</p>
+<p><strong>Per email</strong> (nelle versioni precedenti, se non hai un account o se scegli «Usa la mail»): dopo un
+avviso che chiede il tuo consenso, si apre una mail già scritta verso la nostra casella di assistenza, con la
+conversazione e i dettagli tecnici di quella risposta: la richiesta mandata all'IA e la risposta com'è arrivata. Ci
+possono essere dati sulla tua salute e sui tuoi allenamenti. Parte solo se la mandi tu, dalla tua app di posta; serve
+solo a verificare la risposta e correggere l'app, e si cancella quando la verifica è finita, al
+più tardi dopo 12 mesi. Per poterla allegare, il
+telefono tiene gli ultimi 15 scambi con l'IA, solo sul dispositivo.</p>
+
+<h3>Quando ci scrivi</h3>
+<p>Se scrivi all'assistenza o all'indirizzo per la privacy riceviamo il tuo indirizzo email e quello che scrivi o
+alleghi. Ci serve solo per risponderti (art. 6.1.b e, per le
+richieste sui tuoi dati, 6.1.c del GDPR) e per poter dimostrare di averlo fatto (interesse legittimo). Rispondiamo entro
+2 giorni lavorativi e teniamo le email al massimo 12 mesi. Non mandare password né documenti.</p>
 
 <h3>I tuoi diritti</h3>
 <p>Puoi chiedere in ogni momento di accedere ai tuoi dati, correggerli, cancellarli, averne una copia
@@ -423,7 +543,7 @@ artificiale</strong>, senza conseguenze su quello che hai fatto prima. Puoi anch
 Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>).</p>
 
 <h2 id="english">Privacy policy (English)</h2>
-<p class="sotto">Gym Time · updated 24 December 2026</p>
+<p class="sotto">Gym Time · updated 25 December 2026</p>
 <p>Gym Time shows no ads and uses no analytics or advertising tracking services. The trainer website uses
 Google and Apple tools only for signing in and for security (see «From a computer»).</p>
 <h3>Data controller</h3>
@@ -435,23 +555,9 @@ Firebase Authentication (servers in the United States; the transfer is covered b
 Privacy Framework and standard contractual clauses). They are used only to sign you in and recognise
 you on your devices, and are kept until you delete the account in <strong>Settings › Profile &amp;
 account</strong>. Deleting it also removes your public ID, the codes given to friends, your place in
-clubs, the Eat Time link data, the encrypted copy of health data and, if you have them, the AI and
-study-search counts from the server.</p>
-<!-- OFF (23/12/2026): sales are off. Uncomment when subscriptions are switched on.
-<h3>Subscriptions and free trial</h3>
-<p>Purchases are made through the App Store: Apple handles the payment under its own privacy policy, and
-Gym Time receives neither your name nor your card details. The app sends our server (Google Firebase,
-Milan) the transaction signed by Apple and, for renewals, the signed renewal information: the server
-checks them and keeps, tied to your account, your plan (with or without AI, trial included), the product,
-the purchase date, the expiry dates (including any grace period), the subscription identifier and whether
-the purchase is real or a test one.</p>
-<p><strong>What it is used for:</strong> to unlock what you bought and so that a subscription serves one
-account at a time (Art. 6(1)(b) GDPR).</p>
-<p><strong>For how long:</strong> as long as you have the account; when you delete it, this data is removed
-from the server. Apple keeps its own data under its privacy policy.</p>
-<p><strong>Cancelling:</strong> you cancel the subscription with Apple, in iPhone or iPad Settings ›
-your name › Subscriptions. Deleting the account or the app does not cancel it.</p>
--->
+clubs, the Eat Time link data, the encrypted copy of health data and, if you have them, the AI, study-search and weather counts and the AI
+responses you reported in the app from the server. What is deleted, what stays and how to ask even without the app:
+<a href="elimina-account.html#english">Delete your account and data</a>.</p>
 
 <h3>How much you use the app</h3>
 <p>With an account, the app keeps a few numbers for each day: how long it stayed open, how many times
@@ -472,7 +578,7 @@ Google Firebase (servers in Europe) and we delete them when the image is fixed, 
 <h3>Protection against fake requests</h3>
 <p>To make sure only Gym Time's app and website write to Firebase, the phone uses Apple's App Attest and Google's
 Firebase App Check: a check that the device and the app are genuine. On the Mac, where App Attest isn't
-available, the app uses Apple's DeviceCheck instead: an anonymous token, generated by Apple, that the app
+available, the app uses Apple's DeviceCheck instead: a token generated by Apple, without your name or account, that the app
 sends to Firebase App Check and that Google has Apple verify. DeviceCheck checks that the request comes
 from a real Apple device, not the integrity of the app: on the Mac the check is weaker than on the phone.
 Neither sends any data about you or your
@@ -487,15 +593,12 @@ and the visit (for example the network address) to tell a person from a program,
 developer cannot access. Workout heart rate and the data taken from Health (weight, height, year of
 birth, sex, hours of sleep, waist and body fat) do not go to iCloud: they stay on the phone and in its
 backups and, if you turn it on, in the encrypted copy of health data (see below). You can delete the copy
-at any time in <strong>Settings › Data &amp; backup</strong>.</p>
+at any time in <strong>Settings › Data and backup</strong>.</p>
 <h3>Google Drive</h3>
-<p>Instead of iCloud you can keep the copy on your Google Drive. Gym Time asks Google only for the
-<code>drive.appdata</code> permission: a hidden folder that only Gym Time can see, while the app cannot
-see or change any of your other files. It holds the iCloud sync data plus, since you chose this copy
-and it is yours alone, workout heart rate and the body data taken from Health; all in your own Google
-storage, which the developer cannot access; the token that grants access stays in the phone's keychain.
-You can disconnect Drive and delete the copy in <strong>Settings › Data &amp; backup › Sync</strong>, or
-remove the permission from your Google account.</p>
+<p>Only on iPhone and iPad, in <strong>Settings › Data and backup › Sync</strong>, you can choose your own Google Drive
+instead of iCloud (not on Android for now): the copy sits in a hidden folder that only Gym Time can see
+(<code>drive.appdata</code> permission), it also holds workout heart rate and the body data taken from Health, with no
+encryption added by Gym Time, the developer cannot access it and you delete it from the same page.</p>
 <p>Gym Time's use and transfer to any other app of information received from Google APIs will adhere to
 the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User
 Data Policy</a>, including the Limited Use requirements.</p>
@@ -506,15 +609,59 @@ workouts from other apps, Apple Watch calories, VO2 max and blood oxygen estimat
 choose so, hours of sleep (for the Journey) and the waist and body fat written to Health by the app of a
 smart tape or caliper you pick. Without the
 consent Gym Time neither reads nor writes Health. This data stays on the phone and does not go to
-iCloud. It leaves only towards whom you choose: your Google Drive copy, if you use it, the encrypted copy of
-health data, if you turn it on, and your coach, if you have one (encrypted, see «Friends and clubs»).
+iCloud. It leaves only towards whom you choose: the copy described in «Google Drive», if you use it, the encrypted copy of
+health data, if you turn it on, Eat Time, if you link it, your coach, if you have one (encrypted, see «Friends and
+clubs»), a friend in a «Relative to body weight» duel (weight only, encrypted) and the AI, for what you turn on.
 Workouts from other apps (for example Strava or Garmin) show in the Calendar and count for records,
 kilometres and calories like Gym Time's own, but stay on the phone: they don't go to your log, to iCloud
 or to friends. It is never used for advertising or profiling.
 Heart rate, weight, height and sleep go to Claude only if you turn them on in «What is sent»; workouts from
-other apps only to write a plan or for a Spot report (see «Artificial intelligence»).</p>
+other apps only if you turn on «Workouts from Health» (see «Artificial intelligence»).</p>
+<h3 id="health-connect">Health Connect, on Android</h3>
+<p>On Android, Google's Health Connect takes the place of Health. Gym Time uses it only if you have given consent to
+health data (see below) and tap <strong>Connect Health Connect</strong>: you choose the permissions one by one in
+Android's window. You can refuse one or all of them: the rest of the app works.</p>
+<p><strong>What it reads, and what for:</strong></p>
+<ul>
+<li><strong>Weight and height:</strong> to fill in your profile and work out calories and the load of bodyweight
+exercises; weight also for body progress.</li>
+<li><strong>Body fat:</strong> for body progress, only from the app you pick.</li>
+<li><strong>Workouts from other apps</strong>, with distance, calories, heart rate, elevation, steps, cadence, speed
+and power: to show them in the Calendar and in the stats, with pace and splits. Another app's route on the map is read
+one outing at a time, after you say yes.</li>
+<li><strong>Heart rate and calories</strong> written by a watch or strap during your workouts: for zones, recovery and
+the comparison with our estimate.</li>
+<li><strong>VO2 max and blood oxygen:</strong> for the trend in cardio progress.</li>
+<li><strong>Sleep:</strong> hours slept, only if you turn on «Sleep from Health Connect», for the Journey.</li>
+<li><strong>Menstrual cycle:</strong> the days of your period. The permission is asked separately, only from people who
+use the cycle page (see «Menstrual cycle»).</li>
+<li><strong>Data older than 30 days:</strong> so that earlier progress and records are not lost.</li>
+</ul>
+<p><strong>What it writes:</strong> workouts done with Gym Time, with estimated calories, distance and route; the
+weight, height and body fat you enter; the heart rate measured during a workout by a strap or watch connected to Gym
+Time.</p>
+<p><strong>Where it goes:</strong> it stays on the phone. It does not go into Google's automatic backup (see
+«<a href="#android-en">Gym Time on Android</a>»). It leaves only towards whom you choose: the encrypted copy of health data, your coach
+(encrypted), a friend in a «Relative to body weight» duel (weight only, encrypted) and the Claude-based coach, or the
+other AI you choose in «Your AI», which receives only what you turn on in «What is sent». Workouts from other apps do not go to friends.</p>
+<p><strong>For how long:</strong> what Gym Time has read stays in the app until you delete it or remove the app. What
+it has written stays in Health Connect even if you delete your account: you delete it there. You can remove the
+permissions at any time in Android settings, searching for «Health Connect»: from then on Gym Time no longer reads or
+writes. Withdrawing consent inside Gym Time has the same effect, right away.</p>
+<p><strong>Limited Use:</strong> the use of information received from Health Connect will adhere to the
+<a href="https://support.google.com/googleplay/android-developer/answer/9888170#ahp">Health Connect Permissions
+policy</a>, including the Limited Use requirements. We use this data only for the features you see in the app. We do
+not sell it, use it for advertising or to assess credit or loans, or pass it to data brokers. We transfer it only as
+described above, with your consent, or if the law requires it or for security reasons. We do not read it, unless you
+send it to us, for example by reporting an AI answer.</p>
+<h3>Menstrual cycle</h3>
+<p>If you turn it on, you can mark the days your cycle starts, or take them from Health or Health Connect. It is health
+data: it is used only with your consent, stays on the phone (on iPhone also in its backups) and goes to the coach only if you turn
+on «Menstrual cycle» in «What is sent», off by default: today's day and phase, when the next one is
+expected, the typical length and that of the last cycles, the regularity and, if needed to answer in the chat, the start
+days of the last months are sent.</p>
 <h3>Health data and consent</h3>
-<p>Weight, measurements and progress photos, heart rate, breathing, check-ins sent to your coach and
+<p>Weight, measurements and progress photos, heart rate, breathing, menstrual cycle, check-ins sent to your coach and
 data read from Health are data concerning health (Art. 9 GDPR). The app uses them only with your
 <strong>explicit consent</strong> (Art. 9(2)(a)), asked separately at first launch. Without consent
 these features stay off and the rest of the app works: plans, timers, log, sets and loads, stats and
@@ -529,12 +676,13 @@ sets; breathing set by set; estimated calories; bodyweight exercise loads and th
 weight» duel with a friend; body progress (measurements and photos); the exchange with Health;
 check-ins to your coach.</p>
 <p><strong>Phone and copies:</strong> it stays on the phone and in the copies you choose: in iCloud
-without heart rate and the data taken from Health, on Google Drive all of it; heart rate, breathing, VO2
+without heart rate and the data taken from Health, in the copy described in «Google Drive» all of it; heart rate, breathing, VO2
 max and blood oxygen also in the encrypted copy, if you turn it on.</p>
 <p><strong>Health:</strong> if connected, the app writes your workouts, their calories and your weight
 to it, and reads its data (see «Health»).</p>
 <p><strong>Coach:</strong> if you have one, they receive your sessions with heart rate, breathing and
-weight, and your check-ins, encrypted (see «Friends and clubs»).</p>
+weight, and your check-ins, encrypted (see «Friends and clubs»); the daily nutrition totals from Eat Time
+only if you turn them on in their page.</p>
 <p><strong>Friends:</strong> no health data; only in a «Relative to body weight» duel does the friend
 receive your weight, encrypted.</p>
 <p><strong>Claude:</strong> only what you turn on one by one in <strong>Settings › Artificial
@@ -575,10 +723,21 @@ phone that recorded it.</p>
 switch off: the copies are deleted from the server. They are also deleted if you withdraw consent to
 health data or delete your account. Google processes them on the controller's behalf, as a
 processor.</p>
+<h3>Link with Eat Time</h3>
+<p>On iPhone and iPad you can link Gym Time to Eat Time, our nutrition app, in <strong>Settings › Privacy and consent ›
+Link to Eat Time</strong>. It is off by default, needs your consent to health data, and each kind of data to send is
+turned on separately. Gym Time can send your profile (sex, year of birth, height, weight, goal, activity), your Journey
+in brief and, for each day, whether you trained, minutes, estimated calories and muscle groups. It can receive each
+day's calories, nutrients and number of meals, eating habits and the profile. Totals and habits
+go to the AI only if you turn on «Nutrition from Eat Time» in «What is sent»; the totals go to your coach only if you
+turn them on in their page. The data goes through Google Firebase
+(database in Milan, Italy) encrypted with a key that only your devices have: neither Google nor the developer can read
+it. Legal basis: your explicit consent. When you turn it off, what Gym Time sent is deleted from the server; deleting
+the account deletes the whole link.</p>
 <h3>Outdoor outings and location</h3>
 <p>During a run, a walk, a bike ride or a match recorded with the phone, the app uses your location (also
 with the screen off) only while the outing is in progress, and turns it off at the end. The route stays in
-the phone, in Health and in your Google Drive copy, if you use it; the outing goes to iCloud without the map,
+the phone, in Health or Health Connect and, if you use it, in the copy described in «Google Drive»; the outing goes to iCloud without the map,
 which reaches your other devices only with the encrypted copy of health data. It goes to friends and your
 coach only if you turn on «Outdoor routes» on their page («What they see of you», off by default): the
 last three routes are sent, with fewer points, encrypted like everything else (see «Friends and
@@ -587,7 +746,7 @@ clubs»).</p>
 asks Apple (the Apple Weather service, WeatherKit) for the weather with the approximate location of the starting
 point, rounded to about one kilometre, at the start and at the end of the outing. The route is not sent. From iPhone
 and iPad the request goes straight to Apple. On Android it goes through a server of ours (Google Firebase, Milan,
-Italy): it arrives with your account, used to count the day's requests, and the server asks Apple for the weather
+Italy): the location arrives already rounded, with your account, used to count the day's requests, and the server asks Apple for the weather
 without saying who you are. The server does not save the location: the answer stays in its memory for ten minutes at
 most, and only the number of requests of the day is kept for your account. The weather figures are not kept: only a
 verdict by Gym Time stays in the outing, for example «Demanding heat», which follows the outing in your copies and
@@ -598,11 +757,23 @@ default), with up to three Gym Time friends. Every minute the route so far, the 
 encrypted on your phone with each of those friends' codes and stored on Google Firebase (database in
 Milan, Italy), where neither Google nor the developer can read them; only they see them, in their app.
 When the outing ends, or if you discard it, they are deleted from the server.</p>
+<h3 id="google-maps-en">Google Maps, on Android</h3>
+<p>On Android the map under an outing's route is Google Maps. It loads only when you open a page with the map. To draw
+it, the phone asks Google for the area to show, and Google receives the network address, the phone's model and system, a
+technical identifier, map movements and zooms, and any errors. The route line is drawn by the app on the phone: we don't
+send Google your name, your Gym Time account or your workouts. This data is covered by the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the
+<a href="https://maps.google.com/help/terms_maps/">Google Maps Additional Terms</a>. On iPhone and iPad the map is
+Apple's.</p>
 <h3>Workout location</h3>
 <p>Unless you turn it off (<strong>Settings › Workout › Workout location</strong>), when you save a
-workout the app asks for your location once and turns it, through Apple's maps service, into the name of
-the place (for example «McFit, Milano»). Only the name is saved, never the coordinates: it stays in your
-log and in your iCloud or Google Drive copy, and is sent neither to friends nor to your coach.</p>
+workout the app asks for your location once and turns it into the name of the place (for example «McFit,
+Milano») through Apple's maps service or, on Android, the phone's own, usually Google's, which receives the coordinates. Only the name is saved, never the coordinates: it stays in your
+log and, on iPhone, in the copy you turned on, and is sent neither to friends nor to your coach.</p>
+<p><strong>And to the AI:</strong> from version 1.8 (47) the name of the place is not sent. When the coach needs it,
+for example if it isn't your usual place, only the kind of place is sent («Hotel»), if the name says so. In earlier
+versions, if the place wasn't the usual one, its name was sent with Coach AI's comment, and for people who train at
+home it can be their address: update the app, or turn off «Workout location».</p>
 <h3>Friends and clubs</h3>
 <p>What you share with a friend or a club is encrypted on your device with a code only you know, and
 stored in that form on iCloud and on Google Firebase (database in Milan, Italy): neither Apple, nor
@@ -653,14 +824,41 @@ the <a href="privacy-trainer.html#english">trainer website privacy notice</a>.</
 <h3>Friend notifications</h3>
 <p>When a friend writes to you or reacts to a workout, the notification goes through iCloud's public
 database: it holds only a code derived from your friend address and the kind of alert, with no names
-or content.</p>
+or content. A copy of the alert, with the account identifier of the person sending it, is also kept on Google Firebase
+(Milan, Italy) and is deleted with the account. For Android see below.</p>
+<h3 id="android-en">Gym Time on Android: the other differences</h3>
+<ul>
+<li><strong>Copies:</strong> for now there is no cloud copy of workouts, plans and measurements: they are only on the
+phone, where the app makes a safety copy every day. Google's automatic backup does not contain Gym Time's data. From
+Android 12, if you set up a new phone by copying data directly from the old one, Gym Time's data may move too, health
+data included, but not the data of a gym's clients. If you remove the app without exporting them, they are lost.</li>
+<li><strong>Key of the encrypted copy:</strong> it is kept on the phone. It goes into Google's backup only if the phone
+encrypts it so that Google cannot read it; otherwise it only passes from one phone to another.</li>
+<li><strong>Friend notifications:</strong> they go through Google (Firebase Cloud Messaging). On our Firebase server we
+keep the phone's notification token, the friends' codes without their names, the kinds of alert you chose and the language, without
+your account.</li>
+<li><strong>Protection against fake requests:</strong> instead of App Attest there is Google's Play Integrity, which
+checks that the app and the phone are genuine.</li>
+<li><strong>Sign in with Apple:</strong> Apple's reply (with your name, if you give it) goes through a function of ours,
+which passes it back to the app and saves nothing.</li>
+<li><strong>Dictation:</strong> done by the phone's speech recognition, usually Google's: audio may be processed on its
+servers, depending on the phone's settings.</li>
+<li><strong>Sheets and photos to read:</strong> the text is read on the phone with Google's ML Kit; the images don't go
+to Google, which only receives technical data about the phone and usage.</li>
+<li><strong>Calendar:</strong> only if you turn it on, the app writes and updates appointments and workouts in the
+phone's calendar. What is in the calendar is not sent to us.</li>
+<li><strong>How much you use the app:</strong> on Android the numbers described in «How much you use the app» are not
+collected; the counts of AI, weather and study-search requests remain, as they are needed for the limits.</li>
+</ul>
 <h3>Why and for how long</h3>
 <p>The data is used to provide the service you ask for (Art. 6(1)(b) GDPR): signing in, syncing,
 training with friends, clubs and gyms; health data, in addition, with your consent (Art. 9(2)(a), see
 above). It is kept while you use the app: the account until you delete it,
 what you share until you remove it or delete the account. Apple (iCloud, Sign in with Apple, App
-Attest, DeviceCheck), Google (Firebase Authentication, Firestore, App Check and, if you choose it, Google Drive) and,
-for the features with Claude, Anthropic process it on the controller's behalf as processors.</p>
+Attest, DeviceCheck), Google (Firebase Authentication, Firestore, App Check, Cloud Messaging and, on iPhone, if you choose it,
+Google Drive) and, for the features with Claude, Anthropic process it on the controller's behalf as processors. Google
+Maps and Android's system services (moving to a new phone, place name, dictation) follow instead the privacy policy of Google or of the
+phone's maker.</p>
 <h3>Microphone and camera</h3>
 <p>Used only if you turn them on: the microphone to count breaths, processed on the device and never
 recorded, and to dictate notes, questions to the Help assistant, Journey answers and exercises to find
@@ -674,17 +872,21 @@ sends only what it needs.</p>
 <p><strong>Who knows what:</strong> requests to Gym Time's AI go through a server of ours (Google
 Firebase, Milan, Italy). They reach the server with your account, used to check that you may use the AI, to
 apply the limits and to count the cost. The server forwards them to Anthropic with Gym Time's key, the same
-for everyone, without your account, email or name: Anthropic doesn't know who sends them and sees our
-server's network address, not yours. The server does not save the text, the photos or the answers; as with
+for everyone, without adding your account, email or name: Anthropic doesn't know who sends them and sees our server's
+network address, not yours. From the content, however, in rare cases a person could be recognised: from a rare name, an
+unusual story, or what can be read in a photo. The server does not save the text, the photos or the answers; as with
 any internet connection, Google's technical logs, including the network address, are kept for a limited
-time. Age is sent as a range («aged 35–39»), never the year of birth; the name of the second place where
-you train stays on the phone.</p>
+time. Age is sent as a range («aged 35–39»), the app does not send the year of birth. For the name of the
+place where you train see «Workout location».</p>
 <p><strong>Eat Time:</strong> AI requests from Eat Time, our other app, made with the same account also go
 through this server, under the same rules: the server does not save the text, the photos or the answers,
 and there is a single monthly spending cap for both apps. With your own Anthropic key they leave from the
-phone instead, without going through the server.</p>
-<p><strong>Reading a plan:</strong> when you choose a photo or PDF under «With Claude, right away», the
-photo or PDF is sent as it is: if there's a name or a face, cover it first.</p>
+phone instead, without going through the server. The filter described under «Names and contacts» belongs to Gym Time:
+Eat Time doesn't have it for now, so don't write names or contacts there.</p>
+<p><strong>Reading a plan:</strong> when you choose a photo or PDF under «With Claude, right away», everything that can be read in it is sent: if there's a name or a face, cover it first. The photo is sent without its
+hidden data (location, date, phone). The PDF is sent as it is, with its hidden data (author, title, dates); on iPhone,
+iPad and Mac, from version 1.8 (47), the app removes them first, if it can open the file. The pages of a PDF may also
+contain text the eye can't see: that is sent too.</p>
 <p><strong>Finding and adding exercises:</strong> with «Search with AI» and «Add with AI» the sentence you
 type or dictate is sent, with the list of exercises (the app's and the ones you created).</p>
 <p><strong>Writing a plan:</strong> when you tap «Write it with Claude» in the questionnaire, your
@@ -718,8 +920,7 @@ you attach photos, scanned pages or files, the pages you choose are sent, after 
 what you don't want to send (the app always asks, and PDFs become images, so no hidden text goes; beyond
 6 pages the phone, offline, reads the text from those already covered images and sends the text instead of
 the image); photos are not kept in the app. A medical report or other medical document is sent only with
-consent and «Limits, pain and sleep» on. For every document (a report, a plan, a summary) the coach saves a
-short summary, without names or codes, in «What the coach knows», where you can read, fix or delete it;
+consent and «Limits, pain and sleep» on. For every document (a report, a plan, a summary) the coach saves a short summary (we ask it not to copy names or codes) in «What the coach knows», where you can read, fix or delete it;
 with «Limits, pain and sleep» off, the lines about pain and limits are not sent to the AI again (except as described under «Health data»); the summary is kept with the rest of the diary, in your iCloud too if sync is on.
 The Journey, with the coach chat, its notes and its memory, stays on the phone and, since 10 November
 2026, also in your private iCloud, so iPhone and iPad show the same: including the limits, pain, sleep and
@@ -730,15 +931,26 @@ devices when they connect; only a marker with a code and the dates is left, so t
 coach proposes a program: it decides nothing for you, you can change it or not follow it, and it is not
 a doctor.</p>
 <p><strong>Health data:</strong> heart rate, breathing, weight (with estimated calories, which start
-from it), measurements (height, circumferences, body fat), «Limits, pain and sleep», «Workouts from
-Health» and «Sleep from Health» (hours slept per night) are sent only if
-you gave consent to health data and turn them on one by one in <strong>Settings › Artificial
-intelligence › What is sent</strong>, where they are off by default. Progress photos are never sent.
+from it), measurements (height, circumferences, body fat), «Limits, pain and sleep», «Workouts from Health», «Sleep from Health» (hours slept per night), «Menstrual cycle» (see
+«Menstrual cycle») and «Nutrition from Eat Time» (each day's totals: calories, nutrients, meals logged, fruit and
+vegetables; and the eating habits written in Eat Time, for example «vegetarian»; not the list of what you ate) are
+sent only if you gave consent to health data and turn them on one by one in <strong>Settings › Artificial intelligence
+› What is sent</strong>, where they are off by default. The two exceptions described under «Health data and consent»
+remain: what you yourself tell the coach and serious warning signs. Progress photos are never sent.
 The same applies to the text you take to another AI yourself.</p>
-<p><strong>Names and contacts:</strong> the app never puts them in requests; if you wrote one in a note,
-a plan name or a question, your name, your ID and those of clients, friends and colleagues become
-«[name]», and emails, phone numbers and links become «[email]», «[phone]» and «[link]». Photos and PDFs
-are sent as you left them: what you cover in black is not sent.</p>
+<p><strong>Names and contacts:</strong> the app does not put your name, email or account in requests. They may be in
+what you write: a note, a plan name, a question. From version 1.8 (47) a filter on the phone, before sending, removes
+from the text the ones it recognises: names (yours, those of clients, friends, colleagues and coaches, and the most
+common first names), clubs, places where you trained, IDs, emails, phone numbers, links, home addresses, Italian tax
+codes, IBANs, card numbers and dates of birth. A placeholder is sent instead, for example «[name]».</p>
+<p><strong>What the filter can miss:</strong> a rare name or one the app doesn't know, a name written in lower case,
+details spelled out in words, a number plate or document number, a fact that alone tells who you are: don't write
+them. The filter does not read inside photos and PDF pages: what can be read there is sent. In chat attachments, what
+you cover in black is not sent.</p>
+<p><strong>In earlier versions</strong> only your name, your ID, the names of clients, friends and colleagues, emails,
+phone numbers and links are removed. Also, the Journey coach may receive your coach's name, if it is written in a
+workout in the calendar, and the comment may receive the name of the place (see «Workout location»). We suggest
+updating the app.</p>
 <p><strong>Turning it off:</strong> in <strong>Settings › Artificial intelligence</strong> you turn
 everything off with one switch, or one feature at a time; a feature that is off disappears from the
 app. To read or write a plan the way without Claude stays: the app prepares the text and you take it to
@@ -756,16 +968,21 @@ writes them a plan with Claude, only with the AI consent the client signed and w
 the client chose there. The comment written for an athlete also reaches their coach, if they have
 one. Requests for a client go through Gym Time's server with the trainer's account, used for limits and
 costs; the server does not save them.</p>
+<p><strong>The client check-in</strong> is a feature being tested, not yet open to everyone: the AI reads how a client
+is doing and prepares a summary that only the trainer sees. The same consent applies. Sessions and appointments,
+loads, the current plan, the session package, session notes, and the trainer's notes and method are sent; the app does
+not include the client's name. The client's own check-ins (sleep, energy, pain and notes, and weight if they chose it)
+and sentences about health are sent only if the client chose to share limits and pain.</p>
 <p><strong>Your AI:</strong> in Settings › Artificial intelligence › «Your AI» you choose who answers
 the AI features. With <strong>Claude and your own key</strong> from Anthropic, requests go on your
 Anthropic account, under your own terms with Anthropic. With <strong>another service</strong> (for example
 OpenAI, Mistral, OpenRouter, Google Gemini) the same requests, with the same data you turned on in «What
-is sent» and without your name, go to that service, on your account and under its terms: you choose it
+is sent» and with the same filter on names, go to that service, on your account and under its terms: you choose it
 and pay for it, and that relationship is between you and the service. With <strong>an AI on your
 computer</strong> (for example LM Studio or Ollama) requests go to your computer, on your home network or
 through a private link such as Tailscale, without passing through Gym Time or any other service. In
 these cases requests leave the phone without going through our server: Gym Time doesn't see them and
-doesn't count them in its costs. With a gym client's
+doesn't count them in its costs. With your own key, the service knows whose account it is. With a gym client's
 profile open, their data always goes to Claude only, as the consent they signed says: never to the
 service the trainer chose for themselves.</p>
 <p><strong>To whom and for how long:</strong> using Claude requires signing in to Gym Time. The data
@@ -778,23 +995,39 @@ only requests flagged by its abuse checks may be kept longer (up to 2 years).</p
 <h3>Study search (PubMed)</h3>
 <p>When Gym Time's sources aren't enough to answer a technical question in the Journey chat, the coach can ask
 for a search on PubMed, the public catalogue of scientific studies run by the US National Library of Medicine.
-Our server runs the search, not the AI model: only two to five words about the topic are sent, in English (for
-example «knee, rehabilitation»), never your name, email, age, health data or account; the app and the server
-check them first. PubMed sees our server's address, not yours. We keep how many searches you make each day, at
-most five, for the limit, but not what you search for; the words of a search and the studies found are kept for
-30 days in a copy with no link to you, so the same search doesn't go back to PubMed. The studies found go to the
-model that answers, together with your question, like the rest of the conversation; the studies' title and
-conclusion, without any data about you, go into a list we check before adding them to the verified sources. You
+Our server runs the search, not the AI model: only two to five words about the topic are sent, chosen by the coach, in
+English (for example «knee, rehabilitation»). The app and the server check them first: no numbers, and the app stops
+the search if it finds your account's name or email in them. We do not send PubMed your account, and it sees our
+server's address, not yours. We keep how many searches you make each day, at most five, for the limit, but not what
+you search for. The words of a search and the studies found are kept for up to 30 days in a copy not linked to you, so
+that the same search doesn't go back to PubMed; then they are deleted automatically. The studies found go to the
+model that answers, together with your question, like the rest of the conversation; the studies' title and conclusion, without the words
+searched or who searched, go into a list we check before adding them to the verified sources. You
 can turn the search off in Journey › Journey settings › «Study search».</p>
 
 <h3>Reporting an AI response</h3>
-<p>By pressing and holding a response from the coach or the assistant you can choose «Report this
-response». After a notice asking for your consent, an email already written to the address above opens,
-with the conversation and the technical details of that response: the request sent to the AI and the
-response as it arrived. It may contain data about your health and your workouts. It leaves only if you
-send it, from your own mail app; it is used only to check the response and fix the app, and it is deleted
-when the check is done. To be able to attach it, the phone keeps the last 15 exchanges with the AI, on
-the device only.</p>
+<p>By pressing and holding a response from the coach or the assistant you can choose «Report this response».</p>
+<p><strong>Inside the app</strong> (from version 1.8 (47), if you have an account): you send it from a sheet. Our
+server (Google Firebase, Milan, Italy) receives the reason you choose, the note you write, whether it was the coach or
+the assistant, the language and the app version. The text of the response is sent only if you turn on «Attach the text
+of the response»: it may contain data about your health, and by turning it on you consent to us reading it for this
+purpose. Your name, your email and the conversation are not sent, except for what you write in the note. Next to the
+report we keep your account identifier, only to count reports (at most 10 a day) and to delete them with the account.
+We read them to check the response and fix the app (legitimate interest). They are deleted automatically within 90
+days, or earlier if you delete your account.</p>
+<p><strong>By email</strong> (in earlier versions, if you don't have an account or if you choose «Use email»): after a
+notice asking for your consent, an email already written to our support address opens, with the conversation and the
+technical details of that response: the request sent to the AI and the response as it arrived. It may contain data
+about your health and your workouts. It leaves only if you send it, from your own mail app; it is used only to check
+the response and fix the app, and it is deleted when the check is done, after 12
+months at the latest. To be able to attach it, the phone keeps the
+last 15 exchanges with the AI, on the device only.</p>
+
+<h3>When you write to us</h3>
+<p>If you write to support or to the privacy address, we receive your email address and what you write or attach. We use
+it only to reply (Art. 6(1)(b) and, for requests about your data, 6(1)(c) GDPR) and to be able to show that we did
+(legitimate interest). We reply within 2 business days and keep
+emails for 12 months at most. Don't send passwords or documents.</p>
 
 <h3>Your rights</h3>
 <p>You can ask at any time to access, correct or delete your data, get a copy in a readable format
